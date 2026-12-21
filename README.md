@@ -8,7 +8,7 @@
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| OpenClash | `openclash` | v1.3.0 | `packages/openclash-mihomo-v1.3.0.tar.gz` | mihomo v1.19.35 核心，xz 精简压缩（约 13.3 MiB，运行时解压到内存盘，不占持久存储）；支持订阅/Clash YAML、透明代理、DNS 劫持、策略组与节点切换/测速 |
+| OpenClash | `openclash` | v1.3.1 | `packages/openclash-mihomo-v1.3.1.tar.gz` | mihomo v1.19.35 核心（xz 精简约 13.3 MiB）+ 内置 GeoIP/GeoSite 离线数据库（xz 约 3 MiB），启动时解压到内存盘，不依赖 GitHub 下载；支持订阅/Clash YAML、透明代理、DNS 劫持、策略组与节点切换/测速 |
 | AdGuard Home | `adguardhome` | v1.1.3 | `packages/adguardhome-v1.1.3.tar.gz` | AdGuard Home v1.0.2 广告过滤 DNS；支持图标控制页、启停、端口/上游 DNS 配置、局域网 DNS 自动接管、实时统计与日志 |
 | USB WAN 自动绑定 | `usbwan` | v1.3.0 | `packages/usbwan-auto-v1.3.0.tar.gz` | 重启后自动把 USB 网卡绑定回指定 WAN 口；USB 网卡 MAC 变化时按 USB 物理端口+型号识别并更新绑定，带图标控制页与诊断日志 |
 | UU 主机加速 | `uu` | v1.0.0 | `packages/uu-accelerator-v1.0.0.tar.gz` | 网易 UU 主机加速官方插件 v14.14.4 本地插件版；支持图标控制页开关、状态显示、开机自启与崩溃守护 |
@@ -21,7 +21,7 @@
 
 ### 升级说明
 
-- **OpenClash v1.3.0**：覆盖安装后会自动解压 xz 核心到 `/tmp/openclash`，首次启动可能需要几秒；运行数据（GeoIP/GeoSite/cache）改放内存盘，旧版留在插件目录的 geo 数据库首次启动时会自动移到内存盘释放持久存储。
+- **OpenClash v1.3.1**：覆盖安装后会保留原 `config.yaml` / `settings.conf`；启动时自动把 xz 核心和内置 `geoip.metadb` / `geosite.dat` 解压到 `/tmp/openclash`，首次启动约需数秒；插件目录遗留的旧 geo 文件会自动清理。内置离线数据库可避免路由器访问 GitHub 下载 GeoIP 超时导致 `GEOIP,CN,DIRECT` 等规则校验失败。
 - **AdGuard Home**：升级保留原有配置和规则；如之前开启自动接管 DNS，升级后如未生效可在插件页面重新点击开启。
 - **USB WAN 自动绑定**：升级保留已保存的 WAN/USB 绑定配置。
 - **UU 主机加速**：独立插件包，不随固件内置。
@@ -32,7 +32,7 @@
 
 ```text
 adguardhome-v1.1.3.tar.gz            2509de61d6388827a0a5383a4e52783a7dea88cf5179d1131b927c833f44d0c9
-openclash-mihomo-v1.3.0.tar.gz       0accb426fc27727dce0c3a560dc56d06519cbab8861bda4f554cbefb59cea60b
+openclash-mihomo-v1.3.1.tar.gz       a47e34f535db996edeaf69a11cedf83c96c1e521fb8efb170f55602fc705d1ed
 usbwan-auto-v1.3.0.tar.gz            f7b9f0daf271d04af8deee44dd0b6adda5f1c69c2e7682745698250adb7bdc0f
 uu-accelerator-v1.0.0.tar.gz         2a748dd13195f0360d5c0c39bf7a0d0766c825f8ec1def85084d6b2281ff8193
 ```
@@ -41,7 +41,7 @@ uu-accelerator-v1.0.0.tar.gz         2a748dd13195f0360d5c0c39bf7a0d0766c825f8ec1
 
 ```text
 adguardhome-v1.1.3.tar.gz            ed9e5843c00d0618870b85ab95e4c08c
-openclash-mihomo-v1.3.0.tar.gz       322ea9a348776b40c310ecaf56df6cfd
+openclash-mihomo-v1.3.1.tar.gz       085b5d3a64bf9bd748822891aff56f1d
 usbwan-auto-v1.3.0.tar.gz            2da8b2170924ea47d0bf5651bdd91532
 uu-accelerator-v1.0.0.tar.gz         90c1444ba57a8f3b399eebe02d47dc38
 ```
