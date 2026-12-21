@@ -32,7 +32,7 @@
 
 ```text
 adguardhome-v1.1.3.tar.gz            2509de61d6388827a0a5383a4e52783a7dea88cf5179d1131b927c833f44d0c9
-openclash-mihomo-v1.3.1.tar.gz       a47e34f535db996edeaf69a11cedf83c96c1e521fb8efb170f55602fc705d1ed
+openclash-mihomo-v1.3.1.tar.gz       d801fd2b78258a0722a189c8af27c01ae2197f4649ed511b13b9743e252c6028
 usbwan-auto-v1.3.0.tar.gz            f7b9f0daf271d04af8deee44dd0b6adda5f1c69c2e7682745698250adb7bdc0f
 uu-accelerator-v1.0.0.tar.gz         2a748dd13195f0360d5c0c39bf7a0d0766c825f8ec1def85084d6b2281ff8193
 ```
@@ -41,7 +41,7 @@ uu-accelerator-v1.0.0.tar.gz         2a748dd13195f0360d5c0c39bf7a0d0766c825f8ec1
 
 ```text
 adguardhome-v1.1.3.tar.gz            ed9e5843c00d0618870b85ab95e4c08c
-openclash-mihomo-v1.3.1.tar.gz       085b5d3a64bf9bd748822891aff56f1d
+openclash-mihomo-v1.3.1.tar.gz       c0fc5a7a1f2f2bd8e59bed31f585de18
 usbwan-auto-v1.3.0.tar.gz            2da8b2170924ea47d0bf5651bdd91532
 uu-accelerator-v1.0.0.tar.gz         90c1444ba57a8f3b399eebe02d47dc38
 ```
