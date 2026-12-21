@@ -1,4 +1,4 @@
-name: Upload plugin packages
+name: Build OpenClash v1.3.2 package
 
 on:
   workflow_dispatch:
@@ -10,39 +10,40 @@ permissions:
   contents: write
 
 jobs:
-  upload:
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Download and verify plugin packages
+      - name: Build OpenClash v1.3.2 from v1.3.1
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p packages
-          dl() {
-            local name="$1" url="$2" sha="$3"
-            curl -fsSL --retry 3 --retry-delay 3 --connect-timeout 20 --max-time 900 -o "packages/${name}" "${url}"
-            echo "${sha}  packages/${name}" | sha256sum -c -
-          }
-          dl openclash-mihomo-v1.3.0.tar.gz https://aka.doubaocdn.com/s/nD1wOmdhmt 0accb426fc27727dce0c3a560dc56d06519cbab8861bda4f554cbefb59cea60b
-          dl openclash-mihomo-v1.3.2.tar.gz https://aka.doubaocdn.com/s/tNxs3ZMNXa 05ef56526060f314bc35f05500f47ce3a66e0673753394976f12c18bfc85bb94
-          dl adguardhome-v1.1.3.tar.gz https://aka.doubaocdn.com/s/BqMdiz97rh 2509de61d6388827a0a5383a4e52783a7dea88cf5179d1131b927c833f44d0c9
-          dl usbwan-auto-v1.3.0.tar.gz https://aka.doubaocdn.com/s/VenraIENfi f7b9f0daf271d04af8deee44dd0b6adda5f1c69c2e7682745698250adb7bdc0f
-          dl uu-accelerator-v1.0.0.tar.gz https://aka.doubaocdn.com/s/DRB9WydXAZ 2a748dd13195f0360d5c0c39bf7a0d0766c825f8ec1def85084d6b2281ff8193
-          ls -lh packages
+          srcdir="$(mktemp -d)"
+          tar -xzf packages/openclash-mihomo-v1.3.1.tar.gz -C "$srcdir"
+          cp .build/openclash-v1.3.2/plugin.conf "$srcdir/plugin.conf"
+          cp .build/openclash-v1.3.2/patch_config.awk "$srcdir/scripts/patch_config.awk"
+          bash -n "$srcdir/start.sh"
+          grep -q '^VERSION=1.3.2$' "$srcdir/plugin.conf"
+          grep -q 'geodata-mode: false' "$srcdir/scripts/patch_config.awk"
+          test -s "$srcdir/core/geoip.metadb.xz"
+          test -s "$srcdir/core/geosite.dat.xz"
+          (cd "$srcdir" && tar --sort=name --owner=0 --group=0 --numeric-owner -czf "$GITHUB_WORKSPACE/packages/openclash-mihomo-v1.3.2.tar.gz" .)
+          ls -lh packages/openclash-mihomo-v1.3.2.tar.gz
+          sha256sum packages/openclash-mihomo-v1.3.2.tar.gz
+          md5sum packages/openclash-mihomo-v1.3.2.tar.gz
 
-      - name: Commit plugin packages
+      - name: Commit OpenClash v1.3.2 package
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add packages
+          git add packages/openclash-mihomo-v1.3.2.tar.gz
           if git diff --cached --quiet; then
             echo "No package changes"
           else
-            git commit -m "Add plugin packages: OpenClash v1.3.2 (bundled GeoIP/GeoSite, offline) + existing plugins"
+            git commit -m "Add OpenClash v1.3.2 package (bundled GeoIP/GeoSite)"
             git push
           fi
