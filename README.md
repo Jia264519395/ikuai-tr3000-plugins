@@ -51,3 +51,19 @@ uu-accelerator-v1.0.0.tar.gz         90c1444ba57a8f3b399eebe02d47dc38
 - 仓库只包含适配插件包，不包含固件、签名私钥或用户配置。
 - 所有插件均按「爱快本地插件包」格式打包（`plugin.conf` + `start.sh` + `stop.sh` + `status.sh` + 可选 `ui/`、`scripts/`）。
 - 仅供个人设备与已授权环境使用。
+
+## 插件市场源
+
+在固件的「插件市场」→「市场源/服务器地址」中填写：
+
+```text
+https://cdn.jsdelivr.net/gh/Jia264519395/ikuai-tr3000-plugins@main/market/catalog.db
+```
+
+- 远端目录文件：`market/catalog.db`（`#TR3000_MARKET_DB=1` 格式，包含以上 4 个插件的最新版本）。
+- 目录中的插件包与图标地址均使用 jsDelivr CDN 加速；固件每次打开市场会实时拉取远端目录，不在本机缓存，安装时按目录中的 `size`、`md5`、`sha256` 校验插件包。
+- 备用目录地址（如 jsDelivr 不可用可尝试，插件包地址仍为 CDN）：
+
+```text
+https://raw.githubusercontent.com/Jia264519395/ikuai-tr3000-plugins/main/market/catalog.db
+```
