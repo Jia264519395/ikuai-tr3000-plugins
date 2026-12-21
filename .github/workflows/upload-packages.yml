@@ -27,7 +27,7 @@ jobs:
             echo "${sha}  packages/${name}" | sha256sum -c -
           }
           dl openclash-mihomo-v1.3.0.tar.gz https://aka.doubaocdn.com/s/nD1wOmdhmt 0accb426fc27727dce0c3a560dc56d06519cbab8861bda4f554cbefb59cea60b
-          dl openclash-mihomo-v1.3.1.tar.gz https://aka.doubaocdn.com/s/BkWUiPMbcN a47e34f535db996edeaf69a11cedf83c96c1e521fb8efb170f55602fc705d1ed
+          dl openclash-mihomo-v1.3.1.tar.gz https://aka.doubaocdn.com/s/MmmFxWgNhj d801fd2b78258a0722a189c8af27c01ae2197f4649ed511b13b9743e252c6028
           dl adguardhome-v1.1.3.tar.gz https://aka.doubaocdn.com/s/BqMdiz97rh 2509de61d6388827a0a5383a4e52783a7dea88cf5179d1131b927c833f44d0c9
           dl usbwan-auto-v1.3.0.tar.gz https://aka.doubaocdn.com/s/VenraIENfi f7b9f0daf271d04af8deee44dd0b6adda5f1c69c2e7682745698250adb7bdc0f
           dl uu-accelerator-v1.0.0.tar.gz https://aka.doubaocdn.com/s/DRB9WydXAZ 2a748dd13195f0360d5c0c39bf7a0d0766c825f8ec1def85084d6b2281ff8193
