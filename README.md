@@ -1,0 +1,53 @@
+# 爱快 iKuai TR3000 适配插件
+
+适用于 **Cudy TR3000 / 爱快 iKuai 3.7.26 移植固件** 的本地插件包（`/etc/mnt/plugins/<id>/` 结构，可在「插件管理」页面上传安装）。
+
+> 需要先刷入带本地插件管理功能的移植固件并完成激活。插件包根目录直接包含 `plugin.conf`，不要解压后上传。
+
+## 插件列表
+
+| 插件 | 插件 ID | 版本 | 文件 | 说明 |
+|---|---|---|---|---|
+| OpenClash | `openclash` | v1.3.0 | `packages/openclash-mihomo-v1.3.0.tar.gz` | mihomo v1.19.35 核心，xz 精简压缩（约 13.3 MiB，运行时解压到内存盘，不占持久存储）；支持订阅/Clash YAML、透明代理、DNS 劫持、策略组与节点切换/测速 |
+| AdGuard Home | `adguardhome` | v1.1.3 | `packages/adguardhome-v1.1.3.tar.gz` | AdGuard Home v1.0.2 广告过滤 DNS；支持图标控制页、启停、端口/上游 DNS 配置、局域网 DNS 自动接管、实时统计与日志 |
+| USB WAN 自动绑定 | `usbwan` | v1.3.0 | `packages/usbwan-auto-v1.3.0.tar.gz` | 重启后自动把 USB 网卡绑定回指定 WAN 口；USB 网卡 MAC 变化时按 USB 物理端口+型号识别并更新绑定，带图标控制页与诊断日志 |
+| UU 主机加速 | `uu` | v1.0.0 | `packages/uu-accelerator-v1.0.0.tar.gz` | 网易 UU 主机加速官方插件 v14.14.4 本地插件版；支持图标控制页开关、状态显示、开机自启与崩溃守护 |
+
+## 安装方法
+
+1. 登录爱快后台（默认 `http://192.168.9.1`）。
+2. 进入 **插件管理**，点击上传插件包，选择对应 `.tar.gz` 文件。
+3. 上传完成后在插件卡片中点击启动；已安装旧版时直接覆盖上传，会自动保留 `config.yaml` / `settings.conf` 等配置。
+
+### 升级说明
+
+- **OpenClash v1.3.0**：覆盖安装后会自动解压 xz 核心到 `/tmp/openclash`，首次启动可能需要几秒；运行数据（GeoIP/GeoSite/cache）改放内存盘，旧版留在插件目录的 geo 数据库首次启动时会自动移到内存盘释放持久存储。
+- **AdGuard Home**：升级保留原有配置和规则；如之前开启自动接管 DNS，升级后如未生效可在插件页面重新点击开启。
+- **USB WAN 自动绑定**：升级保留已保存的 WAN/USB 绑定配置。
+- **UU 主机加速**：独立插件包，不随固件内置。
+
+## 文件校验
+
+### SHA256
+
+```text
+adguardhome-v1.1.3.tar.gz            2509de61d6388827a0a5383a4e52783a7dea88cf5179d1131b927c833f44d0c9
+openclash-mihomo-v1.3.0.tar.gz       0accb426fc27727dce0c3a560dc56d06519cbab8861bda4f554cbefb59cea60b
+usbwan-auto-v1.3.0.tar.gz            f7b9f0daf271d04af8deee44dd0b6adda5f1c69c2e7682745698250adb7bdc0f
+uu-accelerator-v1.0.0.tar.gz         2a748dd13195f0360d5c0c39bf7a0d0766c825f8ec1def85084d6b2281ff8193
+```
+
+### MD5
+
+```text
+adguardhome-v1.1.3.tar.gz            ed9e5843c00d0618870b85ab95e4c08c
+openclash-mihomo-v1.3.0.tar.gz       322ea9a348776b40c310ecaf56df6cfd
+usbwan-auto-v1.3.0.tar.gz            2da8b2170924ea47d0bf5651bdd91532
+uu-accelerator-v1.0.0.tar.gz         90c1444ba57a8f3b399eebe02d47dc38
+```
+
+## 说明
+
+- 仓库只包含适配插件包，不包含固件、签名私钥或用户配置。
+- 所有插件均按「爱快本地插件包」格式打包（`plugin.conf` + `start.sh` + `stop.sh` + `status.sh` + 可选 `ui/`、`scripts/`）。
+- 仅供个人设备与已授权环境使用。
