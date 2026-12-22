@@ -12,6 +12,7 @@
 | AdGuard Home | `adguardhome` | v1.1.3 | `packages/adguardhome-v1.1.3.tar.gz` | AdGuard Home v1.0.2 广告过滤 DNS；支持图标控制页、启停、端口/上游 DNS 配置、局域网 DNS 自动接管、实时统计与日志 |
 | USB WAN 自动绑定 | `usbwan` | v1.3.0 | `packages/usbwan-auto-v1.3.0.tar.gz` | 重启后自动把 USB 网卡绑定回指定 WAN 口；USB 网卡 MAC 变化时按 USB 物理端口+型号识别并更新绑定，带图标控制页与诊断日志 |
 | UU 主机加速 | `uu` | v1.0.0 | `packages/uu-accelerator-v1.0.0.tar.gz` | 网易 UU 主机加速官方插件 v14.14.4 本地插件版；支持图标控制页开关、状态显示、开机自启与崩溃守护 |
+| HomeBox 内网测速 | `homebox` | v1.0.0 | `packages/homebox-v1.0.0.tar.gz` | HomeBox v0.2.0 家庭局域网测速工具；支持图标控制页开关、重启、端口配置、内嵌/新窗口测速页与日志；核心 xz 压缩约 3 MiB，启动时解压到内存盘运行 |
 
 ## 安装方法
 
@@ -25,6 +26,7 @@
 - **AdGuard Home**：升级保留原有配置和规则；如之前开启自动接管 DNS，升级后如未生效可在插件页面重新点击开启。
 - **USB WAN 自动绑定**：升级保留已保存的 WAN/USB 绑定配置。
 - **UU 主机加速**：独立插件包，不随固件内置。
+- **HomeBox 内网测速**：默认端口 3300；升级覆盖安装会保留 `settings.conf` 端口配置；核心启动时解压到 `/tmp/homebox` 运行，不额外占用持久分区。
 
 ## 文件校验
 
@@ -60,10 +62,11 @@ uu-accelerator-v1.0.0.tar.gz         90c1444ba57a8f3b399eebe02d47dc38
 https://cdn.jsdelivr.net/gh/Jia264519395/ikuai-tr3000-plugins@main/market/catalog.db
 ```
 
-- 远端目录文件：`market/catalog.db`（`#TR3000_MARKET_DB=1` 格式，包含以上 4 个插件的最新版本）。
+- 远端目录文件：`market/catalog.db`（`#TR3000_MARKET_DB=1` 格式，包含以上 5 个插件的最新版本）。
 - 目录中的插件包与图标地址均使用 jsDelivr CDN 加速；固件每次打开市场会实时拉取远端目录，不在本机缓存，安装时按目录中的 `size`、`md5`、`sha256` 校验插件包。
-- 备用目录地址（如 jsDelivr 不可用可尝试，插件包地址仍为 CDN）：
+- 备用目录地址（如 jsDelivr 不可用或缓存未刷新可尝试，插件包地址仍为 CDN）：
 
 ```text
+https://fastly.jsdelivr.net/gh/Jia264519395/ikuai-tr3000-plugins@main/market/catalog.db
 https://raw.githubusercontent.com/Jia264519395/ikuai-tr3000-plugins/main/market/catalog.db
 ```
