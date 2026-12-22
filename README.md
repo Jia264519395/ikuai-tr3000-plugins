@@ -64,9 +64,8 @@ https://cdn.jsdelivr.net/gh/Jia264519395/ikuai-tr3000-plugins@main/market/catalo
 
 - 远端目录文件：`market/catalog.db`（`#TR3000_MARKET_DB=1` 格式，包含以上 5 个插件的最新版本）。
 - 目录中的插件包与图标地址均使用 jsDelivr CDN 加速；固件每次打开市场会实时拉取远端目录，不在本机缓存，安装时按目录中的 `size`、`md5`、`sha256` 校验插件包。
-- 备用目录地址（如 jsDelivr 不可用或缓存未刷新可尝试，插件包地址仍为 CDN）：
+- 备用目录地址（如 jsDelivr 缓存未刷新可尝试，插件包地址仍为 CDN）：
 
 ```text
-https://fastly.jsdelivr.net/gh/Jia264519395/ikuai-tr3000-plugins@main/market/catalog.db
 https://raw.githubusercontent.com/Jia264519395/ikuai-tr3000-plugins/main/market/catalog.db
 ```
