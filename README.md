@@ -13,6 +13,7 @@
 | USB WAN 自动绑定 | `usbwan` | v1.3.0 | `packages/usbwan-auto-v1.3.0.tar.gz` | 重启后自动把 USB 网卡绑定回指定 WAN 口；USB 网卡 MAC 变化时按 USB 物理端口+型号识别并更新绑定，带图标控制页与诊断日志 |
 | UU 主机加速 | `uu` | v1.0.0 | `packages/uu-accelerator-v1.0.0.tar.gz` | 网易 UU 主机加速官方插件 v14.14.4 本地插件版；支持图标控制页开关、状态显示、开机自启与崩溃守护 |
 | HomeBox 内网测速 | `homebox` | v1.0.0 | `packages/homebox-v1.0.0.tar.gz` | HomeBox v0.2.0 家庭局域网测速工具；支持图标控制页开关、重启、端口配置、内嵌/新窗口测速页与日志；核心 xz 压缩约 3 MiB，启动时解压到内存盘运行 |
+| SakuraFrp 内网穿透 | `natfrp` | v1.0.0 | `packages/natfrp-v1.0.0.tar.gz` | SakuraFrp 启动器（natfrp-service 3.1.9 + natfrp-frpc 0.51.0-sakura-15.1，aarch64 静态核心，xz 压缩约 9.4 MiB）；支持访问密钥登录、远程管理 E2E 密码、可选 HTTPS Web UI、启停/重启与运行日志；启动时解压到内存盘运行 |
 
 ## 安装方法
 
@@ -27,6 +28,7 @@
 - **USB WAN 自动绑定**：升级保留已保存的 WAN/USB 绑定配置。
 - **UU 主机加速**：独立插件包，不随固件内置。
 - **HomeBox 内网测速**：默认端口 3300；升级覆盖安装会保留 `settings.conf` 端口配置；核心启动时解压到 `/tmp/homebox` 运行，不额外占用持久分区。
+- **SakuraFrp 内网穿透**：覆盖安装会保留 `settings.conf` 与 `data/`（含 `data/config.json` 访问密钥、E2E 密钥、WebUI 密码与自签证书）；核心启动时解压到 `/tmp/natfrp` 运行，不额外占用持久分区。默认远程管理开启，首次启用需设置至少 8 位 E2E 密码；Web UI 默认关闭，启用后使用 HTTPS（默认 4101 端口）；已禁用核心自动更新。
 
 ## 文件校验
 
@@ -37,6 +39,8 @@ adguardhome-v1.1.3.tar.gz            2509de61d6388827a0a5383a4e52783a7dea88cf517
 openclash-mihomo-v1.3.2.tar.gz       0c7b55b4a69bc7facba780a49e44cde66066a107a259610346691bb77022ece0
 usbwan-auto-v1.3.0.tar.gz            f7b9f0daf271d04af8deee44dd0b6adda5f1c69c2e7682745698250adb7bdc0f
 uu-accelerator-v1.0.0.tar.gz         2a748dd13195f0360d5c0c39bf7a0d0766c825f8ec1def85084d6b2281ff8193
+homebox-v1.0.0.tar.gz                83b840291d9e1b560b91acf0c18ae33cb31d4457727c8b7669e0908f7dce963b
+natfrp-v1.0.0.tar.gz                 ed4d36db038500ca97768f01c8ee3f93b2c7e4e3f5c4e0892451ab2651f64e95
 ```
 
 ### MD5
@@ -46,6 +50,8 @@ adguardhome-v1.1.3.tar.gz            ed9e5843c00d0618870b85ab95e4c08c
 openclash-mihomo-v1.3.2.tar.gz       f18c1e2f68ad1f67ac7b49f06eef78a0
 usbwan-auto-v1.3.0.tar.gz            2da8b2170924ea47d0bf5651bdd91532
 uu-accelerator-v1.0.0.tar.gz         90c1444ba57a8f3b399eebe02d47dc38
+homebox-v1.0.0.tar.gz                4aefd9f31215447d32a6fe602727dd9d
+natfrp-v1.0.0.tar.gz                 2abe329741cd45d9609448ddb5fc18c8
 ```
 
 ## 说明
@@ -62,7 +68,7 @@ uu-accelerator-v1.0.0.tar.gz         90c1444ba57a8f3b399eebe02d47dc38
 https://cdn.jsdelivr.net/gh/Jia264519395/ikuai-tr3000-plugins@main/market/catalog.db
 ```
 
-- 远端目录文件：`market/catalog.db`（`#TR3000_MARKET_DB=1` 格式，包含以上 5 个插件的最新版本）。
+- 远端目录文件：`market/catalog.db`（`#TR3000_MARKET_DB=1` 格式，包含以上 6 个插件的最新版本）。
 - 目录中的插件包与图标地址均使用 jsDelivr CDN 加速；固件每次打开市场会实时拉取远端目录，不在本机缓存，安装时按目录中的 `size`、`md5`、`sha256` 校验插件包。
 - 备用目录地址（如 jsDelivr 缓存未刷新可尝试，插件包地址仍为 CDN）：
 
