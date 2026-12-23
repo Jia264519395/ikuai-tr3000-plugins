@@ -174,7 +174,7 @@
 | PocketBase 后端 | `pocketbase` | v1.0.1 | `packages/pocketbase-v1.0.1.tar.gz` | PocketBase 后端 0.40.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 | Qdrant 向量数据库 | `qdrant` | v1.0.1 | `packages/qdrant-v1.0.1.tar.gz` | Qdrant 向量数据库 1.21.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 | Shiori 书签管理 | `shiori` | v1.0.1 | `packages/shiori-v1.0.1.tar.gz` | Shiori 书签管理 1.8.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| ttyd Web 终端 | `ttyd` | v1.0.1 | `packages/ttyd-v1.0.1.tar.gz` | ttyd Web 终端 1.7.7 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| ttyd Web 终端 | `ttyd` | v1.0.2 | `packages/ttyd-v1.0.2.tar.gz` | ttyd Web 终端 1.7.7 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 | Woodpecker CI | `woodpecker` | v1.0.1 | `packages/woodpecker-v1.0.1.tar.gz` | Woodpecker CI 3.21.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 | Dragonfly 缓存 | `dragonfly` | v1.0.1 | `packages/dragonfly-v1.0.1.tar.gz` | Dragonfly 缓存 2.2.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 | Zola 静态博客 | `zola` | v1.0.1 | `packages/zola-v1.0.1.tar.gz` | Zola 静态博客 0.23.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
@@ -341,7 +341,7 @@ sunpanel-v1.0.1.tar.gz                  80ba420616969fbad73cdee8e97a913db0db514e
 syncthing-v1.0.1.tar.gz                 63ce55215e0772e0a44e02896286e4a3a2bf40f7bd966a29e86653494b6d37b7
 tempo-v1.0.1.tar.gz                     01cc5cf9f0c35a77f5782afb43a83a1e4267f22b5e466778fc29f2a0227027e4
 traefik-v1.0.1.tar.gz                   aa34a63b0c2cdd167fe66770dea92e6270d3e5f7827d00afc6f7913d6078f239
-ttyd-v1.0.1.tar.gz                      b8ef4da6e224880c05cad268e4d11087a370c5761159ccbf2224661fecc964ee
+ttyd-v1.0.2.tar.gz                      548bcdf66cd74949d9c23166824fc82afb42225aba00650a3b02d54eb2a765df
 tun2socks-v1.0.1.tar.gz                 0a6c02d704c89e3755aa7ffde2db6dd58690cbbaa55c9f2e0307eebe19e061ce
 tusd-v1.0.1.tar.gz                      86a4ae33a4d78d896e9656a0a49da0a4c7fb804d1c1c31ca6ff4b7693b7ae92d
 udp2raw-v1.0.1.tar.gz                   7c6bc299985a38aeb4dee943d84d731005044a791e41e069ef192c065b78d157
