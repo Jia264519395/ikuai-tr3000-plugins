@@ -355,3 +355,6 @@ dragonfly-v1.0.0.tar.gz                5d44d2527ee9fcead81de22fb92279878da5de3b4
 zola-v1.0.0.tar.gz                     b86fd057a026168ae303be0b859a9c8a79a336d832816cf53a6aab0c074a1f9f
 ```
 
+
+
+> 下载说明：单包大于 20MB 的插件，`catalog.db` 中的下载地址使用 `raw.githubusercontent.com`（jsDelivr 对超过 20MB 的单文件返回 403）；其余仍使用 jsDelivr CDN。如当前网络访问 GitHub 受限，请为路由器配置代理后安装大包。
