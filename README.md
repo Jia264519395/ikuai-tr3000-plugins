@@ -364,7 +364,7 @@ zola-v1.0.0.tar.gz                      8a2aeba2daf10cd0a2bcdd81ad916e502df716f8
 ## 插件图标说明（官方 Logo）
 
 - 本目录 `icons/` 已全部替换为各软件官方 Logo（来源：各项目官方仓库/官网资源，以及 homarr-labs/dashboard-icons 收录的官方图标），不再使用首字母占位图。
-- `catalog.db` 中各图标地址已追加内容哈希参数（`?v=<md5前8位>`），用于刷新浏览器与 CDN 的旧图标缓存；图标替换后参数自动变化。
+- `catalog.db` 中各图标地址固定到具体提交（`@614e96e...`）并追加内容哈希参数（`?v=<md5前8位>`），避免 jsDelivr `@main` 分支缓存导致旧图标或旧目录；后续替换图标时同步更新固定提交与哈希参数。
 - 少数上游未发布官方 Logo 的 CLI 项目（`bore`、`chinadns`、`chisel`、`glider`、`hevtunnel`、`phantun`）使用其官方项目名称字标作为图标；上游确无官方图形的项目无法提供官方 Logo。
 - 开源兼容版插件沿用其核心的官方 Logo：`sk5router` 使用 sing-box 官方 Logo，`vremote` 使用 GoTTY 官方 Logo，`wireproxy` 使用 WireGuard 官方 Logo；`gohttpbin` 使用 HTTPBin 官方 HTTP 六边形 Logo。
 - `xunyou` 使用迅游官方 APP 图标；`gecoosac` 使用 GECOOS 集客官网 Logo；`mita` 使用 Mieru 官方 Android 插件图标；`maddy` 使用其官方狐狸几何 Logo；`frpc`/`frps` 使用 FRP 官方 Logo。
