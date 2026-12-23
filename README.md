@@ -364,7 +364,8 @@ zola-v1.0.0.tar.gz                      8a2aeba2daf10cd0a2bcdd81ad916e502df716f8
 ## 插件图标说明（官方 Logo）
 
 - 本目录 `icons/` 已全部替换为各软件官方 Logo（来源：各项目官方仓库/官网资源，以及 homarr-labs/dashboard-icons 收录的官方图标），不再使用首字母占位图。
-- `catalog.db` 中各图标地址固定到具体提交（`@614e96e...`）并追加内容哈希参数（`?v=<md5前8位>`），避免 jsDelivr `@main` 分支缓存导致旧图标或旧目录；后续替换图标时同步更新固定提交与哈希参数。
+- `catalog.db` 中各图标地址固定到具体提交（`@f3daba4...`）并追加内容哈希参数（`?v=<md5前8位>`），避免 jsDelivr `@main` 分支缓存导致旧图标或旧目录；后续替换图标时同步更新固定提交与哈希参数。
+- 旧版第三方插件图标也已替换为官方 Logo：`uu` 使用网易 UU 官方标识、`homebox` 使用官方仪表盘图标、`natfrp` 使用 SakuraFrp 官方启动器头像、`natpierce` 使用皎月连官方蓝色月牙、`vnt`/`vnts` 使用 VNT 官方图标、`lucky` 使用官方 V 标、`npc`/`nps` 使用 NPS 官方火箭 Logo、`ddnsgo` 使用 DDNS-GO 官方图标、`ddnsto` 使用 DDNSTO 官方标、`tailscale` 使用官方九点 Logo、`zerotier` 使用官方应用图标、`openclash` 使用官方猫 Logo、`adguardhome` 使用 AdGuard Home 官方盾牌、`smartdns` 使用官方 Logo、`rustdesk` 使用官方图标、`openlist` 使用 OpenList 官方 Logo；`frpc`/`frps` 保持官方 FRP Logo；`usbwan`/`logpush`/`autotask` 为自研插件，保留自定义图标。
 - 少数上游未发布官方 Logo 的 CLI 项目（`bore`、`chinadns`、`chisel`、`glider`、`hevtunnel`、`phantun`）使用其官方项目名称字标作为图标；上游确无官方图形的项目无法提供官方 Logo。
 - 开源兼容版插件沿用其核心的官方 Logo：`sk5router` 使用 sing-box 官方 Logo，`vremote` 使用 GoTTY 官方 Logo，`wireproxy` 使用 WireGuard 官方 Logo；`gohttpbin` 使用 HTTPBin 官方 HTTP 六边形 Logo。
 - `xunyou` 使用迅游官方 APP 图标；`gecoosac` 使用 GECOOS 集客官网 Logo；`mita` 使用 Mieru 官方 Android 插件图标；`maddy` 使用其官方狐狸几何 Logo；`frpc`/`frps` 使用 FRP 官方 Logo。
