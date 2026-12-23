@@ -8,194 +8,194 @@
 
 ## 插件列表（共 127 个）
 
-> 新增 104 个（100 个常用软件 + 4 个专项插件）均为 v1.0.0；旧插件条目保留。每个包根目录直接包含 `plugin.conf`，可在「插件管理 → 本地插件管理」上传安装。
+> 全部 127 个插件包均已内置与插件市场一致的官方图标 `ui/<id>.png`，并统一升版一次，安装/更新后在插件列表和插件详情页显示的图标与市场图标一致。每个包根目录直接包含 `plugin.conf`，可在「插件管理 → 本地插件管理」上传安装。
 
 ### 网络与加速（51）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| UU主机加速 | `uu` | v1.0.0 | `packages/uu-accelerator-v1.0.0.tar.gz` | 网易 UU 主机加速官方核心，一键开启游戏主机/联机加速 |
-| USB WAN 自动绑定 | `usbwan` | v1.3.0 | `packages/usbwan-auto-v1.3.0.tar.gz` | 重启或 USB 网卡 MAC 变化后自动恢复 WAN 绑定 |
-| HomeBox 内网测速 | `homebox` | v1.0.0 | `packages/homebox-v1.0.0.tar.gz` | 家庭局域网测速工具，支持 Ping / 下行 / 上行单次测速与持续压测 |
-| SakuraFrp 内网穿透 | `natfrp` | v1.0.1 | `packages/natfrp-v1.0.1.tar.gz` | SakuraFrp 内网穿透启动器，支持远程管理与 HTTPS Web UI |
-| 皎月连内网穿透 | `natpierce` | v1.0.0 | `packages/natpierce-v1.0.0.tar.gz` | 皎月连 P2P 内网穿透与虚拟组网，内置 Web 控制台 |
-| VNT 服务端 | `vnts` | v1.0.0 | `packages/vnts-v1.0.0.tar.gz` | VNT 虚拟组网服务端，支持 TCP/TLS、QUIC、WebSocket 与 Web 管理 |
-| VNT 客户端 | `vnt` | v1.0.0 | `packages/vnt-v1.0.0.tar.gz` | VNT 虚拟组网客户端，连接 VNT 服务端加入虚拟局域网 |
-| frpc 内网穿透客户端 | `frpc` | v1.0.2 | `packages/frpc-v1.0.2.tar.gz` | frp v0.72.1 frpc 客户端，TOML 配置校验、代理定义、TLS/QUIC/WebSocket 与仪表盘 |
-| frps 内网穿透服务端 | `frps` | v1.0.2 | `packages/frps-v1.0.2.tar.gz` | frp v0.72.1 frps 服务端，端口/Token/虚拟主机/仪表盘，TOML 校验与启停管理 |
-| Lucky 公网神器 | `lucky` | v1.0.2 | `packages/lucky-v1.0.2.tar.gz` | Lucky v2.19.5 OpenWrt arm64 标准版，默认 16601 管理面板（默认账号密码 666/666） |
-| NPC 内网穿透客户端 | `npc` | v1.0.2 | `packages/npc-v1.0.2.tar.gz` | NPC v0.35.8 客户端（配套 NPS 服务端），支持多传输协议、自动重连与高级配置 |
-| NPS 内网穿透服务端 | `nps` | v1.0.2 | `packages/nps-v1.0.2.tar.gz` | NPS v0.35.8 服务端（Web 管理 + 客户端接入 + P2P + HTTP/HTTPS 代理），内置 Web 资源 |
-| DDNS-GO 动态域名 | `ddnsgo` | v1.0.2 | `packages/ddnsgo-v1.0.2.tar.gz` | DDNS-GO v6.18.3 动态域名解析（多服务商 Web 配置），支持 IPv4/IPv6、定时更新与日志 |
-| DDNSTO 内网穿透 | `ddnsto` | v1.0.2 | `packages/ddnsto-v1.0.2.tar.gz` | DDNSTO 4.2.9 官方 aarch64 客户端，填写令牌即可接入远程访问 |
-| Tailscale 组网 | `tailscale` | v1.0.2 | `packages/tailscale-v1.0.2.tar.gz` | Tailscale 1.80.3（OpenWrt aarch64）tailscaled，含登录链接获取、状态显示与子网路由配置 |
-| ZeroTier 虚拟局域网 | `zerotier` | v1.0.2 | `packages/zerotier-v1.0.2.tar.gz` | ZeroTier One 1.14.1 客户端（内置依赖库），支持多网络 ID、节点/网络状态显示与加入操作 |
-| 迅游加速器 | `xunyou` | v1.0.0 | `packages/xunyou-v1.0.0.tar.gz` | 迅游加速器路由插件 2.0.8.9 aarch64 核心（基于官方 ipk 提取），支持 LAN 接口/厂商/型号/版本配置，自动生成 plugin.conf 与防火墙脚本，支持启停/重启/日志 |
-| 集客 AC 无线控制器 | `gecoosac` | v1.0.0 | `packages/gecoosac-v1.0.0.tar.gz` | 集客 AC 无线控制器 V2.2_202510151606 原生 aarch64 核心（取自官方 arm64 容器镜像），支持 Web 端口/API 端口/密码/语言/HTTPS 配置，支持启停/重启/日志 |
-| 飞鱼分流 SK5 开源兼容版 | `sk5router` | v1.0.0 | `packages/sk5router-v1.0.0.tar.gz` | 飞鱼/SK5 分流开源兼容实现（非飞鱼官方闭源插件）：基于 sing-box 1.14.10，支持多 SK5 上游、urltest、规则走 SK5/规则直连/全局 SK5、域名后缀与 IP/CIDR 分流、mixed 与 redirect 透明入口、iptables LAN 透明代理 |
-| AnyTLS 代理服务 | `anytls` | v1.0.0 | `packages/anytls-v1.0.0.tar.gz` | AnyTLS 代理服务 0.0.13 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Bore 内网穿透 | `bore` | v1.0.0 | `packages/bore-v1.0.0.tar.gz` | Bore 内网穿透 0.6.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| boringproxy 隧道服务 | `boringproxy` | v1.0.0 | `packages/boringproxy-v1.0.0.tar.gz` | boringproxy 隧道服务 0.10.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Brook 代理服务 | `brook` | v1.0.0 | `packages/brook-v1.0.0.tar.gz` | Brook 代理服务 20270101 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| ChinaDNS-NG 分流 | `chinadns` | v1.0.0 | `packages/chinadns-v1.0.0.tar.gz` | ChinaDNS-NG 分流 2025.08.09 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Chisel 隧道服务 | `chisel` | v1.0.0 | `packages/chisel-v1.0.0.tar.gz` | Chisel 隧道服务 1.13.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Cloudflare Tunnel | `cloudflared` | v1.0.0 | `packages/cloudflared-v1.0.0.tar.gz` | Cloudflare Tunnel 2026.12.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| CoreDNS 域名服务 | `coredns` | v1.0.0 | `packages/coredns-v1.0.0.tar.gz` | CoreDNS 域名服务 1.15.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| EasyTier 组网核心 | `easytier` | v1.0.0 | `packages/easytier-v1.0.0.tar.gz` | EasyTier 组网核心 2.6.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Glider 代理转发 | `glider` | v1.0.0 | `packages/glider-v1.0.0.tar.gz` | Glider 代理转发 0.16.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| GOST 代理隧道 | `gost` | v1.0.0 | `packages/gost-v1.0.0.tar.gz` | GOST 代理隧道 2.12.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Headscale 控制面 | `headscale` | v1.0.0 | `packages/headscale-v1.0.0.tar.gz` | Headscale 控制面 0.29.9 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Hev Socks5 Tunnel | `hevtunnel` | v1.0.0 | `packages/hevtunnel-v1.0.0.tar.gz` | Hev Socks5 Tunnel 2.21.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Hysteria 2 加速代理 | `hysteria` | v1.0.0 | `packages/hysteria-v1.0.0.tar.gz` | Hysteria 2 加速代理 app/v2.14.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Juicity 代理服务 | `juicity` | v1.0.0 | `packages/juicity-v1.0.0.tar.gz` | Juicity 代理服务 0.5.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Mihomo 代理核心 | `mihomo` | v1.0.0 | `packages/mihomo-v1.0.0.tar.gz` | Mihomo 代理核心 1.19.35 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Mita 代理服务 | `mita` | v1.0.0 | `packages/mita-v1.0.0.tar.gz` | Mita 代理服务 3.41.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| MosDNS 域名分流 | `mosdns` | v1.0.0 | `packages/mosdns-v1.0.0.tar.gz` | MosDNS 域名分流 5.3.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Nebula 组网节点 | `nebula` | v1.0.0 | `packages/nebula-v1.0.0.tar.gz` | Nebula 组网节点 1.12.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| NetBird 客户端 | `netbird` | v1.0.0 | `packages/netbird-v1.0.0.tar.gz` | NetBird 客户端 0.85.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Pgrok 内网穿透服务 | `pgrok` | v1.0.0 | `packages/pgrok-v1.0.0.tar.gz` | Pgrok 内网穿透服务 1.8.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Phantun UDP-TCP 隧道 | `phantun` | v1.0.0 | `packages/phantun-v1.0.0.tar.gz` | Phantun UDP-TCP 隧道 0.8.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Rathole 内网穿透 | `rathole` | v1.0.0 | `packages/rathole-v1.0.0.tar.gz` | Rathole 内网穿透 0.5.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Sing-box 代理核心 | `singbox` | v1.0.0 | `packages/singbox-v1.0.0.tar.gz` | Sing-box 代理核心 1.14.10 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| sish HTTP 隧道 | `sish` | v1.0.0 | `packages/sish-v1.0.0.tar.gz` | sish HTTP 隧道 4.2.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Shadowsocks-rust 服务 | `ssrust` | v1.0.0 | `packages/ssrust-v1.0.0.tar.gz` | Shadowsocks-rust 服务 1.25.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Tun2Socks 转发 | `tun2socks` | v1.0.0 | `packages/tun2socks-v1.0.0.tar.gz` | Tun2Socks 转发 2.7.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| UDP2Raw 隧道 | `udp2raw` | v1.0.0 | `packages/udp2raw-v1.0.0.tar.gz` | UDP2Raw 隧道 20261129.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| V2Ray 代理核心 | `v2ray` | v1.0.0 | `packages/v2ray-v1.0.0.tar.gz` | V2Ray 代理核心 5.53.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| WireProxy 用户态代理 | `wireproxy` | v1.0.0 | `packages/wireproxy-v1.0.0.tar.gz` | WireProxy 用户态代理 1.1.3 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| WSTunnel 隧道 | `wstunnel` | v1.0.0 | `packages/wstunnel-v1.0.0.tar.gz` | WSTunnel 隧道 11.1.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Xray-core 代理核心 | `xray` | v1.0.0 | `packages/xray-v1.0.0.tar.gz` | Xray-core 代理核心 26.12.22 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| UU主机加速 | `uu` | v1.0.1 | `packages/uu-v1.0.1.tar.gz` | 网易 UU 主机加速官方核心，一键开启游戏主机/联机加速 |
+| USB WAN 自动绑定 | `usbwan` | v1.3.1 | `packages/usbwan-v1.3.1.tar.gz` | 重启或 USB 网卡 MAC 变化后自动恢复 WAN 绑定 |
+| HomeBox 内网测速 | `homebox` | v1.0.1 | `packages/homebox-v1.0.1.tar.gz` | 家庭局域网测速工具，支持 Ping / 下行 / 上行单次测速与持续压测 |
+| SakuraFrp 内网穿透 | `natfrp` | v1.0.2 | `packages/natfrp-v1.0.2.tar.gz` | SakuraFrp 内网穿透启动器，支持远程管理与 HTTPS Web UI |
+| 皎月连内网穿透 | `natpierce` | v1.0.1 | `packages/natpierce-v1.0.1.tar.gz` | 皎月连 P2P 内网穿透与虚拟组网，内置 Web 控制台 |
+| VNT 服务端 | `vnts` | v1.0.1 | `packages/vnts-v1.0.1.tar.gz` | VNT 虚拟组网服务端，支持 TCP/TLS、QUIC、WebSocket 与 Web 管理 |
+| VNT 客户端 | `vnt` | v1.0.1 | `packages/vnt-v1.0.1.tar.gz` | VNT 虚拟组网客户端，连接 VNT 服务端加入虚拟局域网 |
+| frpc 内网穿透客户端 | `frpc` | v1.0.3 | `packages/frpc-v1.0.3.tar.gz` | frp v0.72.1 frpc 客户端，TOML 配置校验、代理定义、TLS/QUIC/WebSocket 与仪表盘 |
+| frps 内网穿透服务端 | `frps` | v1.0.3 | `packages/frps-v1.0.3.tar.gz` | frp v0.72.1 frps 服务端，端口/Token/虚拟主机/仪表盘，TOML 校验与启停管理 |
+| Lucky 公网神器 | `lucky` | v1.0.3 | `packages/lucky-v1.0.3.tar.gz` | Lucky v2.19.5 OpenWrt arm64 标准版，默认 16601 管理面板（默认账号密码 666/666） |
+| NPC 内网穿透客户端 | `npc` | v1.0.3 | `packages/npc-v1.0.3.tar.gz` | NPC v0.35.8 客户端（配套 NPS 服务端），支持多传输协议、自动重连与高级配置 |
+| NPS 内网穿透服务端 | `nps` | v1.0.3 | `packages/nps-v1.0.3.tar.gz` | NPS v0.35.8 服务端（Web 管理 + 客户端接入 + P2P + HTTP/HTTPS 代理），内置 Web 资源 |
+| DDNS-GO 动态域名 | `ddnsgo` | v1.0.3 | `packages/ddnsgo-v1.0.3.tar.gz` | DDNS-GO v6.18.3 动态域名解析（多服务商 Web 配置），支持 IPv4/IPv6、定时更新与日志 |
+| DDNSTO 内网穿透 | `ddnsto` | v1.0.3 | `packages/ddnsto-v1.0.3.tar.gz` | DDNSTO 4.2.9 官方 aarch64 客户端，填写令牌即可接入远程访问 |
+| Tailscale 组网 | `tailscale` | v1.0.3 | `packages/tailscale-v1.0.3.tar.gz` | Tailscale 1.80.3（OpenWrt aarch64）tailscaled，含登录链接获取、状态显示与子网路由配置 |
+| ZeroTier 虚拟局域网 | `zerotier` | v1.0.3 | `packages/zerotier-v1.0.3.tar.gz` | ZeroTier One 1.14.1 客户端（内置依赖库），支持多网络 ID、节点/网络状态显示与加入操作 |
+| 迅游加速器 | `xunyou` | v1.0.1 | `packages/xunyou-v1.0.1.tar.gz` | 迅游加速器路由插件 2.0.8.9 aarch64 核心（基于官方 ipk 提取），支持 LAN 接口/厂商/型号/版本配置，自动生成 plugin.conf 与防火墙脚本，支持启停/重启/日志 |
+| 集客 AC 无线控制器 | `gecoosac` | v1.0.1 | `packages/gecoosac-v1.0.1.tar.gz` | 集客 AC 无线控制器 V2.2_202510151606 原生 aarch64 核心（取自官方 arm64 容器镜像），支持 Web 端口/API 端口/密码/语言/HTTPS 配置，支持启停/重启/日志 |
+| 飞鱼分流 SK5 开源兼容版 | `sk5router` | v1.0.1 | `packages/sk5router-v1.0.1.tar.gz` | 飞鱼/SK5 分流开源兼容实现（非飞鱼官方闭源插件）：基于 sing-box 1.14.10，支持多 SK5 上游、urltest、规则走 SK5/规则直连/全局 SK5、域名后缀与 IP/CIDR 分流、mixed 与 redirect 透明入口、iptables LAN 透明代理 |
+| AnyTLS 代理服务 | `anytls` | v1.0.1 | `packages/anytls-v1.0.1.tar.gz` | AnyTLS 代理服务 0.0.13 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Bore 内网穿透 | `bore` | v1.0.1 | `packages/bore-v1.0.1.tar.gz` | Bore 内网穿透 0.6.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| boringproxy 隧道服务 | `boringproxy` | v1.0.1 | `packages/boringproxy-v1.0.1.tar.gz` | boringproxy 隧道服务 0.10.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Brook 代理服务 | `brook` | v1.0.1 | `packages/brook-v1.0.1.tar.gz` | Brook 代理服务 20270101 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| ChinaDNS-NG 分流 | `chinadns` | v1.0.1 | `packages/chinadns-v1.0.1.tar.gz` | ChinaDNS-NG 分流 2025.08.09 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Chisel 隧道服务 | `chisel` | v1.0.1 | `packages/chisel-v1.0.1.tar.gz` | Chisel 隧道服务 1.13.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Cloudflare Tunnel | `cloudflared` | v1.0.1 | `packages/cloudflared-v1.0.1.tar.gz` | Cloudflare Tunnel 2026.12.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| CoreDNS 域名服务 | `coredns` | v1.0.1 | `packages/coredns-v1.0.1.tar.gz` | CoreDNS 域名服务 1.15.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| EasyTier 组网核心 | `easytier` | v1.0.1 | `packages/easytier-v1.0.1.tar.gz` | EasyTier 组网核心 2.6.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Glider 代理转发 | `glider` | v1.0.1 | `packages/glider-v1.0.1.tar.gz` | Glider 代理转发 0.16.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| GOST 代理隧道 | `gost` | v1.0.1 | `packages/gost-v1.0.1.tar.gz` | GOST 代理隧道 2.12.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Headscale 控制面 | `headscale` | v1.0.1 | `packages/headscale-v1.0.1.tar.gz` | Headscale 控制面 0.29.9 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Hev Socks5 Tunnel | `hevtunnel` | v1.0.1 | `packages/hevtunnel-v1.0.1.tar.gz` | Hev Socks5 Tunnel 2.21.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Hysteria 2 加速代理 | `hysteria` | v1.0.1 | `packages/hysteria-v1.0.1.tar.gz` | Hysteria 2 加速代理 app/v2.14.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Juicity 代理服务 | `juicity` | v1.0.1 | `packages/juicity-v1.0.1.tar.gz` | Juicity 代理服务 0.5.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Mihomo 代理核心 | `mihomo` | v1.0.1 | `packages/mihomo-v1.0.1.tar.gz` | Mihomo 代理核心 1.19.35 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Mita 代理服务 | `mita` | v1.0.1 | `packages/mita-v1.0.1.tar.gz` | Mita 代理服务 3.41.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| MosDNS 域名分流 | `mosdns` | v1.0.1 | `packages/mosdns-v1.0.1.tar.gz` | MosDNS 域名分流 5.3.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Nebula 组网节点 | `nebula` | v1.0.1 | `packages/nebula-v1.0.1.tar.gz` | Nebula 组网节点 1.12.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| NetBird 客户端 | `netbird` | v1.0.1 | `packages/netbird-v1.0.1.tar.gz` | NetBird 客户端 0.85.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Pgrok 内网穿透服务 | `pgrok` | v1.0.1 | `packages/pgrok-v1.0.1.tar.gz` | Pgrok 内网穿透服务 1.8.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Phantun UDP-TCP 隧道 | `phantun` | v1.0.1 | `packages/phantun-v1.0.1.tar.gz` | Phantun UDP-TCP 隧道 0.8.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Rathole 内网穿透 | `rathole` | v1.0.1 | `packages/rathole-v1.0.1.tar.gz` | Rathole 内网穿透 0.5.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Sing-box 代理核心 | `singbox` | v1.0.1 | `packages/singbox-v1.0.1.tar.gz` | Sing-box 代理核心 1.14.10 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| sish HTTP 隧道 | `sish` | v1.0.1 | `packages/sish-v1.0.1.tar.gz` | sish HTTP 隧道 4.2.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Shadowsocks-rust 服务 | `ssrust` | v1.0.1 | `packages/ssrust-v1.0.1.tar.gz` | Shadowsocks-rust 服务 1.25.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Tun2Socks 转发 | `tun2socks` | v1.0.1 | `packages/tun2socks-v1.0.1.tar.gz` | Tun2Socks 转发 2.7.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| UDP2Raw 隧道 | `udp2raw` | v1.0.1 | `packages/udp2raw-v1.0.1.tar.gz` | UDP2Raw 隧道 20261129.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| V2Ray 代理核心 | `v2ray` | v1.0.1 | `packages/v2ray-v1.0.1.tar.gz` | V2Ray 代理核心 5.53.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| WireProxy 用户态代理 | `wireproxy` | v1.0.1 | `packages/wireproxy-v1.0.1.tar.gz` | WireProxy 用户态代理 1.1.3 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| WSTunnel 隧道 | `wstunnel` | v1.0.1 | `packages/wstunnel-v1.0.1.tar.gz` | WSTunnel 隧道 11.1.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Xray-core 代理核心 | `xray` | v1.0.1 | `packages/xray-v1.0.1.tar.gz` | Xray-core 代理核心 26.12.22 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 
 ### DNS 与过滤（2）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| AdGuard Home | `adguardhome` | v1.1.3 | `packages/adguardhome-v1.1.3.tar.gz` | 局域网广告过滤 DNS，支持自动接管、上游配置与实时统计 |
-| SmartDNS 智能 DNS | `smartdns` | v1.0.3 | `packages/smartdns-v1.0.3.tar.gz` | SmartDNS Release48.5 aarch64 静态核心，多上游 DNS 测速、缓存加速、自定义配置 |
+| AdGuard Home | `adguardhome` | v1.1.4 | `packages/adguardhome-v1.1.4.tar.gz` | 局域网广告过滤 DNS，支持自动接管、上游配置与实时统计 |
+| SmartDNS 智能 DNS | `smartdns` | v1.0.4 | `packages/smartdns-v1.0.4.tar.gz` | SmartDNS Release48.5 aarch64 静态核心，多上游 DNS 测速、缓存加速、自定义配置 |
 
 ### 代理工具（1）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| OpenClash | `openclash` | v1.3.2 | `packages/openclash-mihomo-v1.3.2.tar.gz` | mihomo v1.19.35 精简版 OpenClash，支持订阅、策略组切换与透明代理 |
+| OpenClash | `openclash` | v1.3.3 | `packages/openclash-v1.3.3.tar.gz` | mihomo v1.19.35 精简版 OpenClash，支持订阅、策略组切换与透明代理 |
 
 ### 远程工具（2）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| RustDesk 服务端 | `rustdesk` | v1.0.2 | `packages/rustdesk-v1.0.2.tar.gz` | RustDesk Server OSS 1.1.16，内置 hbbs 信令与 hbbr 中继、公钥显示与可配置端口 |
-| VRemote 远程终端 开源兼容版 | `vremote` | v1.0.0 | `packages/vremote-v1.0.0.tar.gz` | VRemote 远程管理/远程终端开源兼容实现（基于 GoTTY 1.11.0，非商业 VRemote 官方客户端）：Web 终端、Basic Auth 账号密码、只读/可写、最大连接数、自定义启动命令 |
+| RustDesk 服务端 | `rustdesk` | v1.0.3 | `packages/rustdesk-v1.0.3.tar.gz` | RustDesk Server OSS 1.1.16，内置 hbbs 信令与 hbbr 中继、公钥显示与可配置端口 |
+| VRemote 远程终端 开源兼容版 | `vremote` | v1.0.1 | `packages/vremote-v1.0.1.tar.gz` | VRemote 远程管理/远程终端开源兼容实现（基于 GoTTY 1.11.0，非商业 VRemote 官方客户端）：Web 终端、Basic Auth 账号密码、只读/可写、最大连接数、自定义启动命令 |
 
 ### 网盘与存储（14）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| OpenList 网盘 | `openlist` | v1.0.2 | `packages/openlist-v1.0.2.tar.gz` | OpenList v4.2.5 lite（AList 社区版）aarch64，内置 Web 管理，支持多存储/WebDAV/离线任务 |
-| Cloudreve 网盘 | `cloudreve` | v1.0.0 | `packages/cloudreve-v1.0.0.tar.gz` | Cloudreve 网盘 4.20.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Croc 文件快传 | `croc` | v1.0.0 | `packages/croc-v1.0.0.tar.gz` | Croc 文件快传 11.7.5 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Dufs 静态文件服务 | `dufs` | v1.0.0 | `packages/dufs-v1.0.0.tar.gz` | Dufs 静态文件服务 0.48.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| FileBrowser 文件管理 | `filebrowser` | v1.0.0 | `packages/filebrowser-v1.0.0.tar.gz` | FileBrowser 文件管理 2.63.23 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Kopia 备份服务 | `kopia` | v1.0.0 | `packages/kopia-v1.0.0.tar.gz` | Kopia 备份服务 0.23.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| MiniServe 文件服务 | `miniserve` | v1.0.0 | `packages/miniserve-v1.0.0.tar.gz` | MiniServe 文件服务 0.35.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Rclone 云盘挂载 | `rclone` | v1.0.0 | `packages/rclone-v1.0.0.tar.gz` | Rclone 云盘挂载 1.76.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Restic REST Server | `restserver` | v1.0.0 | `packages/restserver-v1.0.0.tar.gz` | Restic REST Server 0.15.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| SeaweedFS 对象存储 | `seaweedfs` | v1.0.0 | `packages/seaweedfs-v1.0.0.tar.gz` | SeaweedFS 对象存储 4.59 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| SFTPGo 文件传输 | `sftpgo` | v1.0.0 | `packages/sftpgo-v1.0.0.tar.gz` | SFTPGo 文件传输 2.8.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Syncthing 文件同步 | `syncthing` | v1.0.0 | `packages/syncthing-v1.0.0.tar.gz` | Syncthing 文件同步 2.2.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Tusd 断点续传服务 | `tusd` | v1.0.0 | `packages/tusd-v1.0.0.tar.gz` | Tusd 断点续传服务 2.10.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| WebDAV 服务器 | `webdav` | v1.0.0 | `packages/webdav-v1.0.0.tar.gz` | WebDAV 服务器 6.0.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| OpenList 网盘 | `openlist` | v1.0.3 | `packages/openlist-v1.0.3.tar.gz` | OpenList v4.2.5 lite（AList 社区版）aarch64，内置 Web 管理，支持多存储/WebDAV/离线任务 |
+| Cloudreve 网盘 | `cloudreve` | v1.0.1 | `packages/cloudreve-v1.0.1.tar.gz` | Cloudreve 网盘 4.20.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Croc 文件快传 | `croc` | v1.0.1 | `packages/croc-v1.0.1.tar.gz` | Croc 文件快传 11.7.5 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Dufs 静态文件服务 | `dufs` | v1.0.1 | `packages/dufs-v1.0.1.tar.gz` | Dufs 静态文件服务 0.48.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| FileBrowser 文件管理 | `filebrowser` | v1.0.1 | `packages/filebrowser-v1.0.1.tar.gz` | FileBrowser 文件管理 2.63.23 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Kopia 备份服务 | `kopia` | v1.0.1 | `packages/kopia-v1.0.1.tar.gz` | Kopia 备份服务 0.23.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| MiniServe 文件服务 | `miniserve` | v1.0.1 | `packages/miniserve-v1.0.1.tar.gz` | MiniServe 文件服务 0.35.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Rclone 云盘挂载 | `rclone` | v1.0.1 | `packages/rclone-v1.0.1.tar.gz` | Rclone 云盘挂载 1.76.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Restic REST Server | `restserver` | v1.0.1 | `packages/restserver-v1.0.1.tar.gz` | Restic REST Server 0.15.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| SeaweedFS 对象存储 | `seaweedfs` | v1.0.1 | `packages/seaweedfs-v1.0.1.tar.gz` | SeaweedFS 对象存储 4.59 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| SFTPGo 文件传输 | `sftpgo` | v1.0.1 | `packages/sftpgo-v1.0.1.tar.gz` | SFTPGo 文件传输 2.8.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Syncthing 文件同步 | `syncthing` | v1.0.1 | `packages/syncthing-v1.0.1.tar.gz` | Syncthing 文件同步 2.2.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Tusd 断点续传服务 | `tusd` | v1.0.1 | `packages/tusd-v1.0.1.tar.gz` | Tusd 断点续传服务 2.10.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| WebDAV 服务器 | `webdav` | v1.0.1 | `packages/webdav-v1.0.1.tar.gz` | WebDAV 服务器 6.0.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 
 ### 运维工具（25）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| 日志推送 LogPush | `logpush` | v1.0.2 | `packages/logpush-v1.0.2.tar.gz` | 多平台日志推送：支持 12 种平台、关键词过滤、定时采集、启动通知、测试与立即推送、日志查看 |
-| 自动任务 AutoTask | `autotask` | v1.0.2 | `packages/autotask-v1.0.2.tar.gz` | 纯脚本计划任务：5 字段 cron、@reboot、@every、@daily/@weekly/@monthly，支持立即运行与日志 |
-| Alertmanager 告警 | `alertmanager` | v1.0.0 | `packages/alertmanager-v1.0.0.tar.gz` | Alertmanager 告警 0.35.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Blackbox Exporter | `blackbox` | v1.0.0 | `packages/blackbox-v1.0.0.tar.gz` | Blackbox Exporter 0.30.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Centrifugo 实时消息 | `centrifugo` | v1.0.0 | `packages/centrifugo-v1.0.0.tar.gz` | Centrifugo 实时消息 6.10.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| etcd 键值存储 | `etcd` | v1.0.0 | `packages/etcd-v1.0.0.tar.gz` | etcd 键值存储 3.7.5 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Gotify 消息推送 | `gotify` | v1.0.0 | `packages/gotify-v1.0.0.tar.gz` | Gotify 消息推送 3.2.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Listmonk 邮件列表 | `listmonk` | v1.0.0 | `packages/listmonk-v1.0.0.tar.gz` | Listmonk 邮件列表 7.0.0-beta.3 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Litestream 备份 | `litestream` | v1.0.0 | `packages/litestream-v1.0.0.tar.gz` | Litestream 备份 0.5.21 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Grafana Loki 日志 | `loki` | v1.0.0 | `packages/loki-v1.0.0.tar.gz` | Grafana Loki 日志 3.7.11 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Maddy 邮件服务 | `maddy` | v1.0.0 | `packages/maddy-v1.0.0.tar.gz` | Maddy 邮件服务 0.9.8 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Mailpit 邮件测试 | `mailpit` | v1.0.0 | `packages/mailpit-v1.0.0.tar.gz` | Mailpit 邮件测试 1.35.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| NanoMQ 消息网关 | `nanomq` | v1.0.0 | `packages/nanomq-v1.0.0.tar.gz` | NanoMQ 消息网关 0.25.7 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| NATS 消息队列 | `nats` | v1.0.0 | `packages/nats-v1.0.0.tar.gz` | NATS 消息队列 2.15.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Node Exporter | `nodeexporter` | v1.0.0 | `packages/nodeexporter-v1.0.0.tar.gz` | Node Exporter 1.13.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| ntfy 消息推送 | `ntfy` | v1.0.0 | `packages/ntfy-v1.0.0.tar.gz` | ntfy 消息推送 2.39.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Prometheus 监控 | `prometheus` | v1.0.0 | `packages/prometheus-v1.0.0.tar.gz` | Prometheus 监控 3.17.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Pushgateway | `pushgateway` | v1.0.0 | `packages/pushgateway-v1.0.0.tar.gz` | Pushgateway 1.11.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| rqlite 数据库 | `rqlite` | v1.0.0 | `packages/rqlite-v1.0.0.tar.gz` | rqlite 数据库 10.10.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| SNMP Exporter | `snmp` | v1.0.0 | `packages/snmp-v1.0.0.tar.gz` | SNMP Exporter 0.31.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Stalwart 邮件服务器 | `stalwart` | v1.0.0 | `packages/stalwart-v1.0.0.tar.gz` | Stalwart 邮件服务器 1.3.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Statping-ng 监控 | `statping` | v1.0.0 | `packages/statping-v1.0.0.tar.gz` | Statping-ng 监控 0.93.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Grafana Tempo 链路 | `tempo` | v1.0.0 | `packages/tempo-v1.0.0.tar.gz` | Grafana Tempo 链路 3.1.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Vector 日志管道 | `vector` | v1.0.0 | `packages/vector-v1.0.0.tar.gz` | Vector 日志管道 0.64.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| VictoriaMetrics 时序库 | `victoria` | v1.0.0 | `packages/victoria-v1.0.0.tar.gz` | VictoriaMetrics 时序库 1.159.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| 日志推送 LogPush | `logpush` | v1.0.3 | `packages/logpush-v1.0.3.tar.gz` | 多平台日志推送：支持 12 种平台、关键词过滤、定时采集、启动通知、测试与立即推送、日志查看 |
+| 自动任务 AutoTask | `autotask` | v1.0.3 | `packages/autotask-v1.0.3.tar.gz` | 纯脚本计划任务：5 字段 cron、@reboot、@every、@daily/@weekly/@monthly，支持立即运行与日志 |
+| Alertmanager 告警 | `alertmanager` | v1.0.1 | `packages/alertmanager-v1.0.1.tar.gz` | Alertmanager 告警 0.35.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Blackbox Exporter | `blackbox` | v1.0.1 | `packages/blackbox-v1.0.1.tar.gz` | Blackbox Exporter 0.30.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Centrifugo 实时消息 | `centrifugo` | v1.0.1 | `packages/centrifugo-v1.0.1.tar.gz` | Centrifugo 实时消息 6.10.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| etcd 键值存储 | `etcd` | v1.0.1 | `packages/etcd-v1.0.1.tar.gz` | etcd 键值存储 3.7.5 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Gotify 消息推送 | `gotify` | v1.0.1 | `packages/gotify-v1.0.1.tar.gz` | Gotify 消息推送 3.2.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Listmonk 邮件列表 | `listmonk` | v1.0.1 | `packages/listmonk-v1.0.1.tar.gz` | Listmonk 邮件列表 7.0.0-beta.3 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Litestream 备份 | `litestream` | v1.0.1 | `packages/litestream-v1.0.1.tar.gz` | Litestream 备份 0.5.21 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Grafana Loki 日志 | `loki` | v1.0.1 | `packages/loki-v1.0.1.tar.gz` | Grafana Loki 日志 3.7.11 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Maddy 邮件服务 | `maddy` | v1.0.1 | `packages/maddy-v1.0.1.tar.gz` | Maddy 邮件服务 0.9.8 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Mailpit 邮件测试 | `mailpit` | v1.0.1 | `packages/mailpit-v1.0.1.tar.gz` | Mailpit 邮件测试 1.35.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| NanoMQ 消息网关 | `nanomq` | v1.0.1 | `packages/nanomq-v1.0.1.tar.gz` | NanoMQ 消息网关 0.25.7 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| NATS 消息队列 | `nats` | v1.0.1 | `packages/nats-v1.0.1.tar.gz` | NATS 消息队列 2.15.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Node Exporter | `nodeexporter` | v1.0.1 | `packages/nodeexporter-v1.0.1.tar.gz` | Node Exporter 1.13.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| ntfy 消息推送 | `ntfy` | v1.0.1 | `packages/ntfy-v1.0.1.tar.gz` | ntfy 消息推送 2.39.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Prometheus 监控 | `prometheus` | v1.0.1 | `packages/prometheus-v1.0.1.tar.gz` | Prometheus 监控 3.17.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Pushgateway | `pushgateway` | v1.0.1 | `packages/pushgateway-v1.0.1.tar.gz` | Pushgateway 1.11.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| rqlite 数据库 | `rqlite` | v1.0.1 | `packages/rqlite-v1.0.1.tar.gz` | rqlite 数据库 10.10.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| SNMP Exporter | `snmp` | v1.0.1 | `packages/snmp-v1.0.1.tar.gz` | SNMP Exporter 0.31.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Stalwart 邮件服务器 | `stalwart` | v1.0.1 | `packages/stalwart-v1.0.1.tar.gz` | Stalwart 邮件服务器 1.3.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Statping-ng 监控 | `statping` | v1.0.1 | `packages/statping-v1.0.1.tar.gz` | Statping-ng 监控 0.93.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Grafana Tempo 链路 | `tempo` | v1.0.1 | `packages/tempo-v1.0.1.tar.gz` | Grafana Tempo 链路 3.1.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Vector 日志管道 | `vector` | v1.0.1 | `packages/vector-v1.0.1.tar.gz` | Vector 日志管道 0.64.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| VictoriaMetrics 时序库 | `victoria` | v1.0.1 | `packages/victoria-v1.0.1.tar.gz` | VictoriaMetrics 时序库 1.159.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 
 ### 下载工具（2）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| Aria2 下载器 | `aria2` | v1.0.0 | `packages/aria2-v1.0.0.tar.gz` | Aria2 下载器 1.36.0_2021.08.22 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| qBittorrent 下载器 | `qbittorrent` | v1.0.0 | `packages/qbittorrent-v1.0.0.tar.gz` | qBittorrent 下载器 release-5.3.1_v2.1.3 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Aria2 下载器 | `aria2` | v1.0.1 | `packages/aria2-v1.0.1.tar.gz` | Aria2 下载器 1.36.0_2021.08.22 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| qBittorrent 下载器 | `qbittorrent` | v1.0.1 | `packages/qbittorrent-v1.0.1.tar.gz` | qBittorrent 下载器 release-5.3.1_v2.1.3 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 
 ### 网站与面板（6）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| Caddy Web 服务器 | `caddy` | v1.0.0 | `packages/caddy-v1.0.0.tar.gz` | Caddy Web 服务器 2.11.9 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| LibreSpeed 测速服务 | `librespeed` | v1.0.0 | `packages/librespeed-v1.0.0.tar.gz` | LibreSpeed 测速服务 1.1.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Nginx UI 管理面板 | `nginxui` | v1.0.0 | `packages/nginxui-v1.0.0.tar.gz` | Nginx UI 管理面板 3.3.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Static Web Server | `staticweb` | v1.0.0 | `packages/staticweb-v1.0.0.tar.gz` | Static Web Server 2.44.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Sun-Panel 导航面板 | `sunpanel` | v1.0.0 | `packages/sunpanel-v1.0.0.tar.gz` | Sun-Panel 导航面板 2.0.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Traefik 反向代理 | `traefik` | v1.0.0 | `packages/traefik-v1.0.0.tar.gz` | Traefik 反向代理 3.8.3 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Caddy Web 服务器 | `caddy` | v1.0.1 | `packages/caddy-v1.0.1.tar.gz` | Caddy Web 服务器 2.11.9 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| LibreSpeed 测速服务 | `librespeed` | v1.0.1 | `packages/librespeed-v1.0.1.tar.gz` | LibreSpeed 测速服务 1.1.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Nginx UI 管理面板 | `nginxui` | v1.0.1 | `packages/nginxui-v1.0.1.tar.gz` | Nginx UI 管理面板 3.3.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Static Web Server | `staticweb` | v1.0.1 | `packages/staticweb-v1.0.1.tar.gz` | Static Web Server 2.44.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Sun-Panel 导航面板 | `sunpanel` | v1.0.1 | `packages/sunpanel-v1.0.1.tar.gz` | Sun-Panel 导航面板 2.0.2 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Traefik 反向代理 | `traefik` | v1.0.1 | `packages/traefik-v1.0.1.tar.gz` | Traefik 反向代理 3.8.3 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 
 ### 智能家居（1）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| EVCC 充电管理 | `evcc` | v1.0.0 | `packages/evcc-v1.0.0.tar.gz` | EVCC 充电管理 0.321.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| EVCC 充电管理 | `evcc` | v1.0.1 | `packages/evcc-v1.0.1.tar.gz` | EVCC 充电管理 0.321.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 
 ### 开发工具（15）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| Gitea Git 服务 | `gitea` | v1.0.0 | `packages/gitea-v1.0.0.tar.gz` | Gitea Git 服务 28.5.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Gogs Git 服务 | `gogs` | v1.0.0 | `packages/gogs-v1.0.0.tar.gz` | Gogs Git 服务 0.14.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| go-httpbin 调试服务 | `gohttpbin` | v1.0.0 | `packages/gohttpbin-v1.0.0.tar.gz` | go-httpbin 调试服务 2.26.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| GoProxy 模块代理 | `goproxy` | v1.0.0 | `packages/goproxy-v1.0.0.tar.gz` | GoProxy 模块代理 0.27.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| GoTTY Web 终端 | `gotty` | v1.0.0 | `packages/gotty-v1.0.0.tar.gz` | GoTTY Web 终端 1.11.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Hugo 静态博客 | `hugo` | v1.0.0 | `packages/hugo-v1.0.0.tar.gz` | Hugo 静态博客 0.173.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Memos 备忘录 | `memos` | v1.0.0 | `packages/memos-v1.0.0.tar.gz` | Memos 备忘录 26.11.3 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Miniflux RSS 阅读 | `miniflux` | v1.0.0 | `packages/miniflux-v1.0.0.tar.gz` | Miniflux RSS 阅读 2.3.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| PocketBase 后端 | `pocketbase` | v1.0.0 | `packages/pocketbase-v1.0.0.tar.gz` | PocketBase 后端 0.40.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Qdrant 向量数据库 | `qdrant` | v1.0.0 | `packages/qdrant-v1.0.0.tar.gz` | Qdrant 向量数据库 1.21.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Shiori 书签管理 | `shiori` | v1.0.0 | `packages/shiori-v1.0.0.tar.gz` | Shiori 书签管理 1.8.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| ttyd Web 终端 | `ttyd` | v1.0.0 | `packages/ttyd-v1.0.0.tar.gz` | ttyd Web 终端 1.7.7 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Woodpecker CI | `woodpecker` | v1.0.0 | `packages/woodpecker-v1.0.0.tar.gz` | Woodpecker CI 3.21.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Dragonfly 缓存 | `dragonfly` | v1.0.0 | `packages/dragonfly-v1.0.0.tar.gz` | Dragonfly 缓存 2.2.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Zola 静态博客 | `zola` | v1.0.0 | `packages/zola-v1.0.0.tar.gz` | Zola 静态博客 0.23.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Gitea Git 服务 | `gitea` | v1.0.1 | `packages/gitea-v1.0.1.tar.gz` | Gitea Git 服务 28.5.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Gogs Git 服务 | `gogs` | v1.0.1 | `packages/gogs-v1.0.1.tar.gz` | Gogs Git 服务 0.14.4 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| go-httpbin 调试服务 | `gohttpbin` | v1.0.1 | `packages/gohttpbin-v1.0.1.tar.gz` | go-httpbin 调试服务 2.26.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| GoProxy 模块代理 | `goproxy` | v1.0.1 | `packages/goproxy-v1.0.1.tar.gz` | GoProxy 模块代理 0.27.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| GoTTY Web 终端 | `gotty` | v1.0.1 | `packages/gotty-v1.0.1.tar.gz` | GoTTY Web 终端 1.11.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Hugo 静态博客 | `hugo` | v1.0.1 | `packages/hugo-v1.0.1.tar.gz` | Hugo 静态博客 0.173.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Memos 备忘录 | `memos` | v1.0.1 | `packages/memos-v1.0.1.tar.gz` | Memos 备忘录 26.11.3 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Miniflux RSS 阅读 | `miniflux` | v1.0.1 | `packages/miniflux-v1.0.1.tar.gz` | Miniflux RSS 阅读 2.3.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| PocketBase 后端 | `pocketbase` | v1.0.1 | `packages/pocketbase-v1.0.1.tar.gz` | PocketBase 后端 0.40.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Qdrant 向量数据库 | `qdrant` | v1.0.1 | `packages/qdrant-v1.0.1.tar.gz` | Qdrant 向量数据库 1.21.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Shiori 书签管理 | `shiori` | v1.0.1 | `packages/shiori-v1.0.1.tar.gz` | Shiori 书签管理 1.8.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| ttyd Web 终端 | `ttyd` | v1.0.1 | `packages/ttyd-v1.0.1.tar.gz` | ttyd Web 终端 1.7.7 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Woodpecker CI | `woodpecker` | v1.0.1 | `packages/woodpecker-v1.0.1.tar.gz` | Woodpecker CI 3.21.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Dragonfly 缓存 | `dragonfly` | v1.0.1 | `packages/dragonfly-v1.0.1.tar.gz` | Dragonfly 缓存 2.2.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Zola 静态博客 | `zola` | v1.0.1 | `packages/zola-v1.0.1.tar.gz` | Zola 静态博客 0.23.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 
 ### 媒体服务（5）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| go2rtc 流媒体网关 | `go2rtc` | v1.0.0 | `packages/go2rtc-v1.0.0.tar.gz` | go2rtc 流媒体网关 1.11.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| LiveKit 媒体服务器 | `livekit` | v1.0.0 | `packages/livekit-v1.0.0.tar.gz` | LiveKit 媒体服务器 1.14.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| MediaMTX 流媒体服务 | `mediamtx` | v1.0.0 | `packages/mediamtx-v1.0.0.tar.gz` | MediaMTX 流媒体服务 1.23.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Navidrome 音乐服务 | `navidrome` | v1.0.0 | `packages/navidrome-v1.0.0.tar.gz` | Navidrome 音乐服务 0.66.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Owncast 直播服务 | `owncast` | v1.0.0 | `packages/owncast-v1.0.0.tar.gz` | Owncast 直播服务 0.3.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| go2rtc 流媒体网关 | `go2rtc` | v1.0.1 | `packages/go2rtc-v1.0.1.tar.gz` | go2rtc 流媒体网关 1.11.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| LiveKit 媒体服务器 | `livekit` | v1.0.1 | `packages/livekit-v1.0.1.tar.gz` | LiveKit 媒体服务器 1.14.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| MediaMTX 流媒体服务 | `mediamtx` | v1.0.1 | `packages/mediamtx-v1.0.1.tar.gz` | MediaMTX 流媒体服务 1.23.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Navidrome 音乐服务 | `navidrome` | v1.0.1 | `packages/navidrome-v1.0.1.tar.gz` | Navidrome 音乐服务 0.66.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Owncast 直播服务 | `owncast` | v1.0.1 | `packages/owncast-v1.0.1.tar.gz` | Owncast 直播服务 0.3.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 
 ### 安全认证（3）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| OAuth2 Proxy | `oauth2proxy` | v1.0.0 | `packages/oauth2proxy-v1.0.0.tar.gz` | OAuth2 Proxy 7.15.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Pocket ID 认证 | `pocketid` | v1.0.0 | `packages/pocketid-v1.0.0.tar.gz` | Pocket ID 认证 3.3.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
-| Step CA 证书中心 | `stepca` | v1.0.0 | `packages/stepca-v1.0.0.tar.gz` | Step CA 证书中心 0.31.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| OAuth2 Proxy | `oauth2proxy` | v1.0.1 | `packages/oauth2proxy-v1.0.1.tar.gz` | OAuth2 Proxy 7.15.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Pocket ID 认证 | `pocketid` | v1.0.1 | `packages/pocketid-v1.0.1.tar.gz` | Pocket ID 认证 3.3.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
+| Step CA 证书中心 | `stepca` | v1.0.1 | `packages/stepca-v1.0.1.tar.gz` | Step CA 证书中心 0.31.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 
 ## 新插件使用说明（v0.64+）
 
@@ -228,133 +228,133 @@
 ## 文件校验（SHA256）
 
 ```text
-uu-accelerator-v1.0.0.tar.gz           2a748dd13195f0360d5c0c39bf7a0d0766c825f8ec1def85084d6b2281ff8193
-adguardhome-v1.1.3.tar.gz              2509de61d6388827a0a5383a4e52783a7dea88cf5179d1131b927c833f44d0c9
-usbwan-auto-v1.3.0.tar.gz              f7b9f0daf271d04af8deee44dd0b6adda5f1c69c2e7682745698250adb7bdc0f
-openclash-mihomo-v1.3.2.tar.gz         0c7b55b4a69bc7facba780a49e44cde66066a107a259610346691bb77022ece0
-homebox-v1.0.0.tar.gz                  83b840291d9e1b560b91acf0c18ae33cb31d4457727c8b7669e0908f7dce963b
-natfrp-v1.0.1.tar.gz                   3522ec365c0ab91f72fde90822ca19f9cacc3c760487b90470a369d538694e5e
-natpierce-v1.0.0.tar.gz                ad31a2483e75b4323c9ceee37937af619393e4d35037087400afd17c30f04320
-vnts-v1.0.0.tar.gz                     077bf8863b46d0324fbd0fef0f7153fa49c07e244b04df062d599f60f9d1f3df
-vnt-v1.0.0.tar.gz                      b547f09548c66f4ded50b815a598e830b08134d49ba4a4b07ee205b4ff2b3ec3
-smartdns-v1.0.3.tar.gz                 ee81d01a4a0283e0de8f12076e6e25925af2271d182b54adacd0009fdadd1614
-frpc-v1.0.2.tar.gz                     3ae19e134f04cabced33c5a2d80af168a0401cd0ade43d60ba4a89af4316d572
-frps-v1.0.2.tar.gz                     6fcfb86b1a73bd85fefecdcda663dbdbf21b3e87aa53a4b2abd605ffe7daa267
-lucky-v1.0.2.tar.gz                    4a1a75827f740440c842fcf07da064beedc5b3af70949063b35e4967e62ad456
-npc-v1.0.2.tar.gz                      718bc3f8eec8bdd22378c8f63629c1cd190f09de0b9e9d7c4cbcf076aa3fca49
-nps-v1.0.2.tar.gz                      28e36823c9a5beccb5b6132d762d74f04cf02e8c1bbbc4042970aa107351f90a
-ddnsgo-v1.0.2.tar.gz                   3f02d056620567aecb469611224adb3684a2f232d66a224add9a795cdc157ca0
-ddnsto-v1.0.2.tar.gz                   6c391a419b23fb7365b18d2a01591c890ffb0af4a5b14509d4660aeeddecabdd
-tailscale-v1.0.2.tar.gz                4cb8790f190e910fb519d5c866f5a4bcef8dbaa0e5e6fe6fc426e9181a819462
-zerotier-v1.0.2.tar.gz                 9b33c781d39cd25b8d2c91cad922d5cc9eae20dd02603ed393d095b1312f1840
-rustdesk-v1.0.2.tar.gz                 c1a297dbf188ce63a92e80a13c77c92a40f8863c6db3e1f1b45fb64ef08372cd
-openlist-v1.0.2.tar.gz                 29e400a903bdcc2162bf129ffdc44304318d1ea22384671369c529a19e7206cc
-logpush-v1.0.2.tar.gz                  24735e8057c495a0f3264a84e8ed8907ec1fca01836e03637679795eccf40c97
-autotask-v1.0.2.tar.gz                 900a5be1de92c5410f9cfcab6b2c482375f39dc227d45a97c41f0176ec2b5ff9
-xunyou-v1.0.0.tar.gz                    6be03b332ae19e0a3a6cd1ab7baec929445c92b7a89fc8f5b67bcb8b66a2baf1
-gecoosac-v1.0.0.tar.gz                  8895dac7e30ff0be207107a10f944cd21203648238607c8f028eae7008ca5dbf
-sk5router-v1.0.0.tar.gz                 c98770dbc1f64af103209d5f304f6bc945d6ee3efb2640baf5fdb8e0aa13faa1
-vremote-v1.0.0.tar.gz                   93a223f38bfbf380374504895ba2b95a1710fc317a6e17899c1f0f3bf0fd2689
-alertmanager-v1.0.0.tar.gz              822725923847b0788c445b4b3cd328cbdddc1fd5341e1f18ed2f743e00606dbc
-anytls-v1.0.0.tar.gz                    a083e509da712211ebc96c0e5a6eafec9e5652e11caa0198cdfe3a0087ffaf18
-aria2-v1.0.0.tar.gz                     5d69e0fc0ba10994a3363474e93d6d9413915ef689192d299476f65f632eadb8
-blackbox-v1.0.0.tar.gz                  90e44d9e6d893c7e865e95754d5de97a81290973a4ea0c1e62ed49defe3010dd
-bore-v1.0.0.tar.gz                      24f4d756944d6479b65e76d31955b198167250b32412f9b228229dac81fe1ec1
-boringproxy-v1.0.0.tar.gz               4e5424c87cc593b34d06b61be8653e52df70fdf84f701274d2d9a35493d3ee62
-brook-v1.0.0.tar.gz                     d08770396d6afe9c8785045d88e6c9e363efbb1a65d91f8cb000dcd46bc20a61
-caddy-v1.0.0.tar.gz                     52dd75f6ba1af0ee8ee2b913f0ec2e18e4806e4607efc7f1413c2cace648fb1e
-centrifugo-v1.0.0.tar.gz                75365d088a714370286cb5142215c50edf0e6496dfac54a1984e5cb792d41cea
-chinadns-v1.0.0.tar.gz                  779a9d13403a2356a8cdc669e993b74073b65faa484ea487ede892aae67a47ec
-chisel-v1.0.0.tar.gz                    69439a39c5fd59a5c805c3a8cba54f2d226064c06f910e406ccdf43111b5f0db
-cloudflared-v1.0.0.tar.gz               56f4cbf75fd59473a9db3ce04669b28c209070fc9837aedd7a1d98ee63f8b438
-cloudreve-v1.0.0.tar.gz                 59729f879ab098db4f40464236262806e46e2d77673808886506d4c987a1057b
-coredns-v1.0.0.tar.gz                   d70fc625700290576ee48253d3d5ac4a6844adb24dd4a96384ea3b8032ac474f
-croc-v1.0.0.tar.gz                      0e87e4f306a58c7256e9a2b4a3fed8c230ae26acca40c6382bbb1836e11a6bd8
-dufs-v1.0.0.tar.gz                      b79d3f42786c6279c9900fd04af4b03394d2e26b77af9a40bc6a2090b94adb3f
-easytier-v1.0.0.tar.gz                  51693fa53c5af0141c3323c3dbbd9ed356f15c001a8210327054c91025d3f6ce
-etcd-v1.0.0.tar.gz                      068063c93c24e55fd78923d74ddacf82d5a4d9ff1109d15e7b7bc8e18390fa72
-evcc-v1.0.0.tar.gz                      8f9120cbbc9612076da88c15d1fc57b2844bcebe64b8d82b0fcdb236138d6872
-filebrowser-v1.0.0.tar.gz               6ac7b7c195d095e3ee485f8dc4da908046e3ccd1b9722c317f71c674c2b48bd1
-gitea-v1.0.0.tar.gz                     e921a653cc1a2213cecd59c54dd4ad6c8ac7510d29f09ceb6503d488c812ad77
-glider-v1.0.0.tar.gz                    9c3c1194b7e6504324b180da18b6e389ce50af27c7b7624ba3cd2cb4dab61d80
-go2rtc-v1.0.0.tar.gz                    c86a695a3eab895acd1d1775b9c260fc57d2a652ac5bc0b6849067c8030ea2b2
-gogs-v1.0.0.tar.gz                      18740d8f2a85c2c0b8ce78aa38dc3493d4ccfe5d746b869d7b97b25a30b81d4a
-gohttpbin-v1.0.0.tar.gz                 635c476df93126be16bef9dac087c42f83b81c8cfbb04f4d9b1463f2d185b831
-goproxy-v1.0.0.tar.gz                   cbec9d45e2b7ef70fce4360abc9ceb501b8143f3a7e024108fd7de2fb33d75d5
-gost-v1.0.0.tar.gz                      91b15b3f8d1a7f0b7e5c4d4f7aeb74b3a4fc2bfedb2dd67e21f4c462555cfc41
-gotify-v1.0.0.tar.gz                    e1d32b8c79cc4256301d5f799e61db3a7df6c9ca6a38403bc1a9146d05d0c057
-gotty-v1.0.0.tar.gz                     2a217e5c570420c72b73da79cf8ea9f2022f7fda165377fef2e2a4536b506d2f
-headscale-v1.0.0.tar.gz                 b3ca395f4d0fb8c972cba7cc3e57d8af3e597e7ba1cf9d3827a5c2c3549b76a4
-hevtunnel-v1.0.0.tar.gz                 f599104c2f59a07287f27d80b24f52afe30731382f6c18b400b118888f937eca
-hugo-v1.0.0.tar.gz                      75756dfb479aacc8e09c783073e2b2a48609c2eb816dd0722d9578690771619d
-hysteria-v1.0.0.tar.gz                  4f8a18381b1c313729882c2ff62f0df3ffb608b6b863963255c21291d61a4963
-juicity-v1.0.0.tar.gz                   a44fb0a676627371a9198c7dda82fed263c57ddc2b4ba5a15b2d2c01d3d3d536
-kopia-v1.0.0.tar.gz                     c18e3e81775982e07d531171a7d1610d1f6fd8540a142f6a703c1443a36a75aa
-librespeed-v1.0.0.tar.gz                778c5408bb8977e771dcd5cf3eff2880a5c9dbe5238a41a6eb6ed659c722ebc8
-listmonk-v1.0.0.tar.gz                  440a16a175fb9229577a779fb3c7175ac0199af0f407d09b888c73c14c3a7e6b
-litestream-v1.0.0.tar.gz                4bcb59b75057ddd98c957e5023a78cc04ecca79a14935797788dd20392893f0f
-livekit-v1.0.0.tar.gz                   8be8ee22dd4d6ca56665251ea4a542e97c17dbfe6ddbf44bc322bb1e021eb853
-loki-v1.0.0.tar.gz                      74c1c3eed112d713ab393832296c2987c15d5938fbc5f59da1a70c0e13d8af96
-maddy-v1.0.0.tar.gz                     effa7f107282c82e962237a6d87521c24e32e8899b4f89588fe7c66a0b62ac5e
-mailpit-v1.0.0.tar.gz                   3b8e723d3670848f2dcf5416cf8d80782b4a9f5af8bad8d6126d5454eb50deeb
-mediamtx-v1.0.0.tar.gz                  f82694a5d135072224126f343a1cafa77b244e0ff1dbd54e155ed87e58d56a03
-memos-v1.0.0.tar.gz                     85ca2ea5b5b3f1090ef58f6a245ca32af51d67ab4e9460638ac9a60d7339057e
-mihomo-v1.0.0.tar.gz                    1f61adef8a63113f9f5916f430bbedd519649d7fc7aba75bbc6a82c83bfcf667
-miniflux-v1.0.0.tar.gz                  30f93533b6f7bccecb616d2e20085f079fb6b1aba8caaee93856e19437f1a84c
-miniserve-v1.0.0.tar.gz                 67e5516e18a5b1d4b3d13b91d9d45381444c138fe415c413bebc803118bc5e10
-mita-v1.0.0.tar.gz                      27cb4ff7c4bba8473f92dbc0fa06abacf249767eff79aae56f47af07938c30ea
-mosdns-v1.0.0.tar.gz                    73a7302ace2ccf1ae3b48378b2af97adb57b5d074f6f3fb1fe0d7218a0371862
-nanomq-v1.0.0.tar.gz                    3fd3696c273d08ef75a3db4663f554bbf0da13751d038957f6678d78357e087a
-nats-v1.0.0.tar.gz                      9a5df76ca29bc5139f6222760e2a81b5ce916da576535a9691540db9f8db010f
-navidrome-v1.0.0.tar.gz                 132fba1badcc7589a4b2e49d22727f045d37e7ed86eb9e4a1786e09371a7b010
-nebula-v1.0.0.tar.gz                    c108a1f5273927c5aea3cac0f3fac2f533219ed14a70c16ec5ec5006bf652f83
-netbird-v1.0.0.tar.gz                   7ed95940cfc2dc64bd471c2c569d207ff5dd4e3ccefa086c6f27810eac407131
-nginxui-v1.0.0.tar.gz                   180aabeed9ba5cbe21e47f9d501577d7a8f523ac35044986c5c463f1fbca1f04
-nodeexporter-v1.0.0.tar.gz              549a777b4021e6df920c36d00de07f356dca84d9a6704e4766f615c2a316d332
-ntfy-v1.0.0.tar.gz                      19186cd6e716a38420fb182b8be2eea4d86a0f2f81d07ef1e264f40870981f63
-oauth2proxy-v1.0.0.tar.gz               788b5a3750cfe9187a460ab10a577841e2666e972bddd38751703e8314eb2a26
-owncast-v1.0.0.tar.gz                   6353aa8bb4598de50d7131b08292d53c400c1d571c889374b77db7e38e5967ba
-pgrok-v1.0.0.tar.gz                     93e1696d56306a5348c2c85fd4c7c879e5bef2866b43631d2cdebbccaba2f46d
-phantun-v1.0.0.tar.gz                   34972c0f90c37813757d2f12b854d24ba22e42b1a6c1649e5f6b65180ef8fee2
-pocketbase-v1.0.0.tar.gz                0b010a750b0cff04d55a7d7442bc59bd81f566d6035848600a8b1cea3545ada8
-pocketid-v1.0.0.tar.gz                  07e5c4e93e0cc7703740ca63e10003655694dfd2d847d4fc27e52809a3420a97
-prometheus-v1.0.0.tar.gz                5fe0efb984cf4edac19a0ecd9f03174b6e5cb6148816b5fe0ddc0093105600cd
-pushgateway-v1.0.0.tar.gz               5ed1098007837970570ac8f540d0c9a1c59429ec43cb412ca26c7ab500d02dbe
-qbittorrent-v1.0.0.tar.gz               575c11095d90baf811d7228373ef62f29dc0b4b6252b6a3f4ceb21ad63b5a41f
-qdrant-v1.0.0.tar.gz                    5e61ffd3edb2525eef2a3177724cd490f6b1d846e9e23e946d7f8d4e8ab561a0
-rathole-v1.0.0.tar.gz                   bbbf4b612db7767171e8ffc41b0fa4fc3762cb530d0ec2de660e8772088bc479
-rclone-v1.0.0.tar.gz                    2d42f14a9ae2b85a980c338214fae41265dea86e577362131aefe5197af6ea5e
-restserver-v1.0.0.tar.gz                e1273f9e42c51382acd1a3cc33d44e441540dd24b91e8d1c575c19a9a06fc4b0
-rqlite-v1.0.0.tar.gz                    2503a8e69b35f8544ac26f76b088a02620cec5dd0b699174aa6b04a405f37115
-seaweedfs-v1.0.0.tar.gz                 3b73283a8bde475d00b8b0405d07ea7502b0d6d41b0cbae39fd76bfecc727151
-sftpgo-v1.0.0.tar.gz                    88fd47226f5c2d7349ba18a3238579d235929ce209817dfaccbed660d2020be7
-shiori-v1.0.0.tar.gz                    8476dd9737e7eecd6852d1174995aab963215c46bdeb11fcc2dea7f14c4437b1
-singbox-v1.0.0.tar.gz                   a50dd5d8a4757d5aa5f1a82bee3b574921b891c80acc5aa4586ea9d67686c6f8
-sish-v1.0.0.tar.gz                      51daaaa0a2dcd65e528b7d55873b16162d5c06ba1e25d923b32d67b09c21971c
-snmp-v1.0.0.tar.gz                      0e39cdaa3bbacaa265c85b28ea60465fec526e88b741ed93af4a54521e821963
-ssrust-v1.0.0.tar.gz                    f0a59883e37098abfdff87828720965e5664071503c021c610e25f17931d9eaf
-stalwart-v1.0.0.tar.gz                  49936cedb68f7721711451a0f6488235dc633687abfd225312b95ff351065252
-staticweb-v1.0.0.tar.gz                 c7d992d4366e44c521ceba3b91570bbe39ad7da047671a160db80df21d7784ce
-statping-v1.0.0.tar.gz                  1864864782e3ac0d59d20db7581c03a5c696f9fd4e33597b5e576caf8a6e213a
-stepca-v1.0.0.tar.gz                    5b62b5f5bb7f67004588c9c9616e31e9bce7a15a4a25f513c1ccfa7f055d7cf1
-sunpanel-v1.0.0.tar.gz                  7b4eabf0570162d5ec06443ded14c0134f995b4969354490618b59fe92530c3e
-syncthing-v1.0.0.tar.gz                 ea6036a7e77e4ce910b3e6a42470c1a24006c880ee6abb65a1aa1c7dfeefb8ec
-tempo-v1.0.0.tar.gz                     ed8580c3dbb1d73d5512d62dc50f03a184a15956a392274fccbbfa654ebde33a
-traefik-v1.0.0.tar.gz                   f6ca865d22eff5d5f1a254f36e8fb5f250091bd71423b880df6c40641d6bb722
-ttyd-v1.0.0.tar.gz                      fbd1fe58e35e6fdf994a75628e83341455a5f341b1ad56f86e14942066f86369
-tun2socks-v1.0.0.tar.gz                 cd2ba8093fe251da4eb00ecb54ccb985407ced2e6f4641e45679c970d240d2e8
-tusd-v1.0.0.tar.gz                      2f0882886fea549d6aea22d424c23face08f63693e1629ed0de2f10625cb3501
-udp2raw-v1.0.0.tar.gz                   4dffee1a38d2a15ce5098d46d511a81b9941f9f3fab596b3ef0a4cd914e2085c
-v2ray-v1.0.0.tar.gz                     c7082e544ff8d7ec8a2e94063280fee8f6c9a0adb63b57c2a26b12d6185ba7d0
-vector-v1.0.0.tar.gz                    abed6b697fc668d3a551f68f3b50dd7c6c3ae679ce729f8fd825c95b9326e3ed
-victoria-v1.0.0.tar.gz                  03fc95a615acb0eca0bce96d4fe7c2bb657ea3ba326fcb184d0c50e7578da261
-webdav-v1.0.0.tar.gz                    8eec07358d2f8cb8a6b2d1b8ec25b73d3cfbf80c3d6a9f47bd949b54c3ddb476
-wireproxy-v1.0.0.tar.gz                 7ca7ce02a06ef26c9ed8de97ca598fdd7de8f0f7ad4107428dc2ca843b742c86
-woodpecker-v1.0.0.tar.gz                d1999d3f6798e55a31cd10129670be93e0920cb6fc5bf8a50287cd8b577d3a6c
-wstunnel-v1.0.0.tar.gz                  bb4a03184262b498a1282abc37803f6c15937b174d8cfada22fbba5237c0e826
-xray-v1.0.0.tar.gz                      dd6fbaa46bb473b285d39d4591ea6ea1f3428531fefb888a8809e7ce31d04212
-dragonfly-v1.0.0.tar.gz                 74311df76f01de3682e49db185e90a047fa2640c5ce00906f1bf1d684d280a4f
-zola-v1.0.0.tar.gz                      8a2aeba2daf10cd0a2bcdd81ad916e502df716f8aa3947220626dd571424e7e7
+uu-v1.0.1.tar.gz           ef8080de17d1a68f19d5165b06241c5b1fe82018cc4f98e3bf3094512c8e669e
+adguardhome-v1.1.4.tar.gz              779ff29de15a04a132ada7b6279b6a6fe945011b470c02dba031f54201cbb51c
+usbwan-v1.3.1.tar.gz              34376f256b76ccf29d5e2a0c497e9a06d4e1d4a8ea1ecfd981b417f197a02223
+openclash-v1.3.3.tar.gz         a74427d73a11385a2a17bb8ce3eff381da56c89a3e2300d28276a87454820226
+homebox-v1.0.1.tar.gz                  5d529452fe3c2a082246f288b79e5ee1a26727b7db8ce8dae7bc0c9f09c1e75e
+natfrp-v1.0.2.tar.gz                   36c2ac2daea8df9fe9c2936a403850287f3c8c765abfca8b0a3907b53381008e
+natpierce-v1.0.1.tar.gz                1ad7350021fc1f4d121a19bedd81220fa5bbc81e0311ea6a8bdc8fb2bc2777b6
+vnts-v1.0.1.tar.gz                     aa1dab353d5da8677f8a03461e1c29fb8387284279856ae8c3654e68bf4da18f
+vnt-v1.0.1.tar.gz                      075f776e8b6b4c69f1aec7dcc15160d917abdeb83fdaeb956b338747b04d0db7
+smartdns-v1.0.4.tar.gz                 e314d643088219b0d0d670e5a7944d261f36ecc83981f1d18782396185629d17
+frpc-v1.0.3.tar.gz                     e51f65f2435d4e2a256c056f48ed5b99f976e6f1c42969e6657a9d2d9f088ab0
+frps-v1.0.3.tar.gz                     443e25b6736373e00f1002f26eafb546a5eb22f91163d1c72e3ed2b411b4fd48
+lucky-v1.0.3.tar.gz                    80562011bb5947d6d0fd884a6d8516a6072a95b6b5ff006a3940a9e338bcf39b
+npc-v1.0.3.tar.gz                      9041e89bd6482da15c76753b07e4bc3e29cd1899a23664a6bbc3c24b09c431d3
+nps-v1.0.3.tar.gz                      d5ae19f9edc22c19a633875f1bbc5c62d3fadce43a7f100762895f0c0bb906ff
+ddnsgo-v1.0.3.tar.gz                   e71a462600b8602eeae7f431e6b1dc05d71032a8ec6513fa198df99232ed3ac9
+ddnsto-v1.0.3.tar.gz                   b73132b9d6c9ec50a24c6b95eb721dca3e7a64c8c4da327ffdd7054a5e709fff
+tailscale-v1.0.3.tar.gz                ad52df94d98e44e6fd56f8968382ef39b866bf8b2211ec5ed32dcdc8ce458524
+zerotier-v1.0.3.tar.gz                 024d4c936cd376547ae4b6069ce33da910d684220182c6b8e4278c2d146000c1
+rustdesk-v1.0.3.tar.gz                 67f379cd4eb19d9733b611e6618bd6a86d4c1cdffc5b76acbb5f1dfc7d77c087
+openlist-v1.0.3.tar.gz                 bc14ef833c56fd1bab01ccdb6b047a3ad09853849dd7b879faae0f3abee199ed
+logpush-v1.0.3.tar.gz                  680657c23a460f681eb8413aadf31cdd5720ad4007f10b169148fddb770002ec
+autotask-v1.0.3.tar.gz                 190ad2641c5919a2063182baecdcbcdcc1a624dca3da412f8b8161c756582e74
+xunyou-v1.0.1.tar.gz                    7e1b7f3ea0cb32f1da2d399a13141d3a252fc8764748d75b479ac67f1fc24ba2
+gecoosac-v1.0.1.tar.gz                  3aa1dfb1573810289abdb3e39133d3283b487e52159cb1000343ad750dcedd23
+sk5router-v1.0.1.tar.gz                 acaf53435c3965454745aedff85fc94595f238908ee25f2356c4bf0b6e698fb9
+vremote-v1.0.1.tar.gz                   51e0a00f49c4fc23589d0381eca8133d0f98b10d17e9867667f5ac0796d89641
+alertmanager-v1.0.1.tar.gz              8827beea6383547464f9aa74c6feed0d835933e8d6dae93667dd59a776014809
+anytls-v1.0.1.tar.gz                    96840d1b87c5cda6ce8c7bdc6437234a2180cdacdfea2065bde4cc2d58940153
+aria2-v1.0.1.tar.gz                     a2b946a58d7086bf5a2da89d1a24432fb8068ebac82c882e1ec401bd28dc3c13
+blackbox-v1.0.1.tar.gz                  21dc83a7e427904e3dfd85f585afbe3eb6b5f302d4fad5526e92a4bc4ec68e83
+bore-v1.0.1.tar.gz                      2ebad4ad29ef724ae23a95660ba6f59c3607de73fd5b441ef543b79627b99dd3
+boringproxy-v1.0.1.tar.gz               3b8e0fafb5f8c452e82af783c6f3c1377820b6ac313e79add378ef1ddeb35adc
+brook-v1.0.1.tar.gz                     aa430c40549fbcd452c81411d7ac4451069f8781b2557585b98ac7849d723afb
+caddy-v1.0.1.tar.gz                     02d4938da59f96ce515e5bd0994f81a26d31249fe1338a8f140b81f1146c3267
+centrifugo-v1.0.1.tar.gz                bacbcd7a56e5e364fdcef30a2438502cee9a9cdaf78ccc09b934aa53ab3b0223
+chinadns-v1.0.1.tar.gz                  d524c0b9db85f26e03232c12fda1f2a712999c857cb727f16961be077eb76009
+chisel-v1.0.1.tar.gz                    2ac95d7537b8c445389167ccd9a88e6d9099ae21ad049890a8c6b9f0447550da
+cloudflared-v1.0.1.tar.gz               e8a425dfc306675640d95d5e387871b52bfc2620a6268957dcb4e4260ba75dda
+cloudreve-v1.0.1.tar.gz                 b98a0dc8fe399b60348bf60b2529289b600f2c768943e34dcc3b08ae170cebae
+coredns-v1.0.1.tar.gz                   7862806bd69044d7d0f1620e859f799a6e9a59e56b9185a6b040a728d5a339f5
+croc-v1.0.1.tar.gz                      95a92d005401ec5a6ade770d998053bdd352fce02882848c2aec31c7858ef6ae
+dufs-v1.0.1.tar.gz                      a516550b7dd16020737f05c17a5a31d475b10dfad9d1b250cfb8976a9aa7e279
+easytier-v1.0.1.tar.gz                  911b00667166f729eb8889de61f178d0736bc7f4f1e9fda1f6da9679d4f12974
+etcd-v1.0.1.tar.gz                      4273facc7acb5fc712a4eb7260a0079f00ea5cadfcb5772e717b6bbd42777458
+evcc-v1.0.1.tar.gz                      43cb637c72748e60b773ea2d23d57d7a2a461da516da55841664406d98ec855c
+filebrowser-v1.0.1.tar.gz               894d8f5e13fd33fa2eecaf1d144f11f37972d84725245590d577b2100bb3fa56
+gitea-v1.0.1.tar.gz                     b8632f16004400385c3f875cb2c28c829f83c60fd08b856b679e99582c8f086c
+glider-v1.0.1.tar.gz                    f4c9a7540c0c4d225445e25b76281a73d875794460be10cb216956abf8d3e820
+go2rtc-v1.0.1.tar.gz                    1b3b0a6fd90f45935fa10956d322ab0aac0908fac35f8c4e3736fdc85c21a18b
+gogs-v1.0.1.tar.gz                      4da516d8c057bd4c823ac44afe2bbe5317c94dde4620273c9d7d0509e54ad4e9
+gohttpbin-v1.0.1.tar.gz                 34990873c2fb6f887c505aa4d34f2e2fd2fa318e981857b629dfc641a4e2141c
+goproxy-v1.0.1.tar.gz                   232e98a269e195302399cf2a197afa38ab9faa3a65bc18f69049e696810653ee
+gost-v1.0.1.tar.gz                      924b625a5f823627c4fad7bbbe6943a16fb1f65f50362b5e1bc6d39740e8f0eb
+gotify-v1.0.1.tar.gz                    5cd4fba10e46283ebcceb4c371bb74001dd78ead084e7b898dddc7dd90a0d84f
+gotty-v1.0.1.tar.gz                     88788b0ca2bbfdf8b19e6c0f6a134d0e9b7945e7d745897a83e720c0208f1414
+headscale-v1.0.1.tar.gz                 35c31bafb235c8a0ae948bcc266a669f1a1ff72f5fa6cf94ac51906af3401820
+hevtunnel-v1.0.1.tar.gz                 059211e55909a26846ecf6465e6330246d8120076892ba829bc587fe8e8f4207
+hugo-v1.0.1.tar.gz                      64a720058ed02885f035e8c57e5559f669dc0d41caa8365496717d2ea61c0a7e
+hysteria-v1.0.1.tar.gz                  2994cd61bf33df4c76e7abb81c24d8ce5c0b49ae03233a5538e7ae6531d5d525
+juicity-v1.0.1.tar.gz                   89302ae6e194781f6aaadb867cd410ffd7ed49353f850421291276e70b0ced1b
+kopia-v1.0.1.tar.gz                     3faea2e2a7dabc3fce4fcb4b4122fd0acbe22d0bcb1072569ce8ab800b6660db
+librespeed-v1.0.1.tar.gz                99dfd3c1435864854fff345c82b347c8934309ca3ec43a57748df809e439fad4
+listmonk-v1.0.1.tar.gz                  96758e8524c3247b6b5441293e806cdf54669ea3fe34ff50f757817632859081
+litestream-v1.0.1.tar.gz                eec87a790ea37640ffe9a5a8b22acde4982cd27a613b15f7f0fd045f07900bb4
+livekit-v1.0.1.tar.gz                   6f38e3b4204a1d978c684da1485334aa087fe9c75f3fd6653e79f6db3dc3322e
+loki-v1.0.1.tar.gz                      77eff02f2305753e925d17d8631aef38c19d906cb164788f883b44b1b5bc4cbc
+maddy-v1.0.1.tar.gz                     7bbb03931bdfbf129f5995d101a40b7f53570e312918a043ed3fe6f79a9bc8fa
+mailpit-v1.0.1.tar.gz                   d242c643c1a945e273113b7fc3e40e427e7486127ed6c981c0f813d19fea7a2b
+mediamtx-v1.0.1.tar.gz                  a87086ae659f37286d001b265a22bdf1b197724d3819f98992b774d32f5768ed
+memos-v1.0.1.tar.gz                     ffd7cf1bfc514a2e3ded6499cdbdc6e591162011cdb7d33ab99aeecbc8cf32ad
+mihomo-v1.0.1.tar.gz                    e81dea64f0082e2cb1cf83309683722a05c3ee39ec3818a4f8aa97baeff55223
+miniflux-v1.0.1.tar.gz                  1d9fe6c1da5c72e4cbb9f268b2711c2023369419c6db709596a1928b1ab11742
+miniserve-v1.0.1.tar.gz                 09f8a98657b0eb8153d77c8e43ed8af584fdfc331e60615e394b0af63e20226b
+mita-v1.0.1.tar.gz                      f01c212904427df3ec65e42823453ed10f54e4dce4cbc0c1f91e9bc7083d75ad
+mosdns-v1.0.1.tar.gz                    6dbd27bccf7d790f7713d295a0ea4d580d23a878e40230934125e229582008b0
+nanomq-v1.0.1.tar.gz                    d0b35b0e7ec97c171444fd405069f2b79b4492c36d94aaf6d2b66bc19ec49349
+nats-v1.0.1.tar.gz                      4f8d237b24057945e805415d9438084e51ad2901d3578dd9d4414bbaed4b6737
+navidrome-v1.0.1.tar.gz                 b985c0a7863dd02ee0df86869642fee9f7094b1634dffc565327d7643144fe1a
+nebula-v1.0.1.tar.gz                    07c07aaf8fa0f8c5279b2809f94007a6244f57e2a36f6a8b80af783664474070
+netbird-v1.0.1.tar.gz                   59e62f6584bec110bee431ee39f946b7a3a9431c749f90227bcdff940ae527c0
+nginxui-v1.0.1.tar.gz                   2fe2fe7c735fa0266ffb24abf4a6f010b323ee60b114d59eabeb83be59f8b19f
+nodeexporter-v1.0.1.tar.gz              7680dffe695591615cc38909c7599dcc663e97ef62f1a7bbd1e13a66f42b3850
+ntfy-v1.0.1.tar.gz                      80bd877ce050d1154e697684734c610d39e4a135263d07d402f6932ff4af8f74
+oauth2proxy-v1.0.1.tar.gz               94bb25ff7009279099adb1e4c9344dab1ae5d387c2ed38e21e871b3b0f165119
+owncast-v1.0.1.tar.gz                   5c16b8762e197e17f75f6b1d2c495b9dc018a8d2cfc0b21ba39d7c18d4532373
+pgrok-v1.0.1.tar.gz                     693ad12d98952064029a4584514669efdf1b910bf57d7c925529391eda7ac8b4
+phantun-v1.0.1.tar.gz                   2650a2c325969265cec07519eaf03636a8e1e9a6e76b1b6650a7fc69c5751c5b
+pocketbase-v1.0.1.tar.gz                953e7567b311ac9bedd89a2750ea4f133ca22d5fe590e38cb579942897610f51
+pocketid-v1.0.1.tar.gz                  2b395b5d183837ad7a500b7dda50bff58c0139ca49ab43a869750624ea69becd
+prometheus-v1.0.1.tar.gz                120ec8d85d63b5b1d743218fa977b1c2f723f33dc09586487af23e23e82375ba
+pushgateway-v1.0.1.tar.gz               f0234a19066741b14d74ce2f32976f82e6fec0638b1ad9a004e9ae809c3772fa
+qbittorrent-v1.0.1.tar.gz               56905a909b7d4b20e28ad1abb93265e24f8be4b4fa7a855c3eaacfe7f071583b
+qdrant-v1.0.1.tar.gz                    d7a09e3f7571dbb74c1086836caea879b16404ad4a692410bced76d8794735bf
+rathole-v1.0.1.tar.gz                   e4431f96915cb428a48587f3bb0bac88e733bb8dccfd02dec2b2b5528fb7f908
+rclone-v1.0.1.tar.gz                    b106942ef24cdf135aec1330786d096006d0d2617c5eb8308c31ad159e3aa16e
+restserver-v1.0.1.tar.gz                95a89c3396429cfc5887ad94cb3c26be094c8416ad473d48015150632935eb6c
+rqlite-v1.0.1.tar.gz                    ea79bdab900a7bc18c048f05f47faf35076283c178b0f4a34ddde10be9dfb5d9
+seaweedfs-v1.0.1.tar.gz                 2e70dd116901aa6feb274a4865c5e2ded1aaa7b18aab50d7fbb1a1573664618f
+sftpgo-v1.0.1.tar.gz                    d7f37ccbe2ffaee0db58390e73826c603289774ac2fad1181c4539f518ba94dd
+shiori-v1.0.1.tar.gz                    006eb39c61018f8c2559d8d9a6db033b87f4aa6efa42991829e0755b63c4d859
+singbox-v1.0.1.tar.gz                   4509c09fb89c8cd0cc135f8c166f526f5b99957445a43ab77ddc0d961f8f47e6
+sish-v1.0.1.tar.gz                      9d2c3ac4552f99167c7f0e8ffb46545428ad78a36964b3507cdd833a140e54f3
+snmp-v1.0.1.tar.gz                      78c65d22bf44780af71bb997e9c4e0b9ea6f5a6bd0f436982ec0b2a09d070219
+ssrust-v1.0.1.tar.gz                    97f3f246f0e4391dad7e4148424291b1d10f7afa5874a990af47e8d4af65cfa2
+stalwart-v1.0.1.tar.gz                  563c340c324073c6bfb283b9fc7e10d91c83c300fe9d1ddd186ebc0bc1b69f08
+staticweb-v1.0.1.tar.gz                 2e78eceebfa76e201ac24709dab141f33b8d71df5f7ac4abaf729969332130dd
+statping-v1.0.1.tar.gz                  358c03b792fea9ce11c217f78424a2cd2392fa7326f045e8275da1f7faa32ea4
+stepca-v1.0.1.tar.gz                    15c321c309f8498070316c2094bb2413f61bb43d230fae2ddb049314996f46b5
+sunpanel-v1.0.1.tar.gz                  80ba420616969fbad73cdee8e97a913db0db514e314233ad03f3860db063ef96
+syncthing-v1.0.1.tar.gz                 63ce55215e0772e0a44e02896286e4a3a2bf40f7bd966a29e86653494b6d37b7
+tempo-v1.0.1.tar.gz                     01cc5cf9f0c35a77f5782afb43a83a1e4267f22b5e466778fc29f2a0227027e4
+traefik-v1.0.1.tar.gz                   aa34a63b0c2cdd167fe66770dea92e6270d3e5f7827d00afc6f7913d6078f239
+ttyd-v1.0.1.tar.gz                      b8ef4da6e224880c05cad268e4d11087a370c5761159ccbf2224661fecc964ee
+tun2socks-v1.0.1.tar.gz                 0a6c02d704c89e3755aa7ffde2db6dd58690cbbaa55c9f2e0307eebe19e061ce
+tusd-v1.0.1.tar.gz                      86a4ae33a4d78d896e9656a0a49da0a4c7fb804d1c1c31ca6ff4b7693b7ae92d
+udp2raw-v1.0.1.tar.gz                   7c6bc299985a38aeb4dee943d84d731005044a791e41e069ef192c065b78d157
+v2ray-v1.0.1.tar.gz                     f659c01c43a39e8fb44758a087253e69e4d54bb1045dc389de216bc8b8f42d44
+vector-v1.0.1.tar.gz                    6ca148f438c2b1406d8a7511f11d40ad5b26f872b1b041bf629037417cc3d1d5
+victoria-v1.0.1.tar.gz                  427d511dd8e860bb056b5026b6cb68c2afe7acf8f856e38ba8e07d5fe7a70987
+webdav-v1.0.1.tar.gz                    faf95dd7a6a75301ab7891b4005a33a0fe0193ff4d74fa0c0ec29a535923dca1
+wireproxy-v1.0.1.tar.gz                 2830517afdc252cc81e38258567ebe418fee08a47c53fd318b44779d34214790
+woodpecker-v1.0.1.tar.gz                1e10a3bccf92b05ff92691062a3960fac847a74614f50c35387a9371f823d5ce
+wstunnel-v1.0.1.tar.gz                  5096f606bfab6415570459aa93bca23b074e9f5ce80608c1de49158d31fd7e89
+xray-v1.0.1.tar.gz                      93f3d42913a94f8a65cd10517401a7b524a7433e56996d6f2e4005c95ac17415
+dragonfly-v1.0.1.tar.gz                 e363248479a7ea3873118ad7eb9aed2d2a40e867317bb9797f4fcba3ffd983c8
+zola-v1.0.1.tar.gz                      3938e607fe937ec10a148dd28081ca3a6f31e82e3cfeefc3a28ce3f3ce18d9dd
 ```
 
 
