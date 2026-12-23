@@ -21,15 +21,15 @@
 | 皎月连内网穿透 | `natpierce` | v1.0.0 | `packages/natpierce-v1.0.0.tar.gz` | 皎月连 P2P 内网穿透与虚拟组网，内置 Web 控制台 |
 | VNT 服务端 | `vnts` | v1.0.0 | `packages/vnts-v1.0.0.tar.gz` | VNT 虚拟组网服务端，支持 TCP/TLS、QUIC、WebSocket 与 Web 管理 |
 | VNT 客户端 | `vnt` | v1.0.0 | `packages/vnt-v1.0.0.tar.gz` | VNT 虚拟组网客户端，连接 VNT 服务端加入虚拟局域网 |
-| frpc 内网穿透客户端 | `frpc` | v1.0.0 | `packages/frpc-v1.0.0.tar.gz` | frp v0.72.1 frpc 客户端，TOML 配置校验、代理定义、TLS/QUIC/WebSocket 与仪表盘 |
-| frps 内网穿透服务端 | `frps` | v1.0.0 | `packages/frps-v1.0.0.tar.gz` | frp v0.72.1 frps 服务端，端口/Token/虚拟主机/仪表盘，TOML 校验与启停管理 |
-| Lucky 公网神器 | `lucky` | v1.0.0 | `packages/lucky-v1.0.0.tar.gz` | Lucky v2.19.5 OpenWrt arm64 标准版，默认 16601 管理面板（默认账号密码 666/666） |
-| NPC 内网穿透客户端 | `npc` | v1.0.0 | `packages/npc-v1.0.0.tar.gz` | NPC v0.35.8 客户端（配套 NPS 服务端），支持多传输协议、自动重连与高级配置 |
-| NPS 内网穿透服务端 | `nps` | v1.0.0 | `packages/nps-v1.0.0.tar.gz` | NPS v0.35.8 服务端（Web 管理 + 客户端接入 + P2P + HTTP/HTTPS 代理），内置 Web 资源 |
-| DDNS-GO 动态域名 | `ddnsgo` | v1.0.0 | `packages/ddnsgo-v1.0.0.tar.gz` | DDNS-GO v6.18.3 动态域名解析（多服务商 Web 配置），支持 IPv4/IPv6、定时更新与日志 |
-| DDNSTO 内网穿透 | `ddnsto` | v1.0.0 | `packages/ddnsto-v1.0.0.tar.gz` | DDNSTO 4.2.9 官方 aarch64 客户端，填写令牌即可接入远程访问 |
-| Tailscale 组网 | `tailscale` | v1.0.0 | `packages/tailscale-v1.0.0.tar.gz` | Tailscale 1.80.3（OpenWrt aarch64）tailscaled，含登录链接获取、状态显示与子网路由配置 |
-| ZeroTier 虚拟局域网 | `zerotier` | v1.0.0 | `packages/zerotier-v1.0.0.tar.gz` | ZeroTier One 1.14.1 客户端（内置依赖库），支持多网络 ID、节点/网络状态显示与加入操作 |
+| frpc 内网穿透客户端 | `frpc` | v1.0.1 | `packages/frpc-v1.0.1.tar.gz` | frp v0.72.1 frpc 客户端，TOML 配置校验、代理定义、TLS/QUIC/WebSocket 与仪表盘 |
+| frps 内网穿透服务端 | `frps` | v1.0.1 | `packages/frps-v1.0.1.tar.gz` | frp v0.72.1 frps 服务端，端口/Token/虚拟主机/仪表盘，TOML 校验与启停管理 |
+| Lucky 公网神器 | `lucky` | v1.0.1 | `packages/lucky-v1.0.1.tar.gz` | Lucky v2.19.5 OpenWrt arm64 标准版，默认 16601 管理面板（默认账号密码 666/666） |
+| NPC 内网穿透客户端 | `npc` | v1.0.1 | `packages/npc-v1.0.1.tar.gz` | NPC v0.35.8 客户端（配套 NPS 服务端），支持多传输协议、自动重连与高级配置 |
+| NPS 内网穿透服务端 | `nps` | v1.0.1 | `packages/nps-v1.0.1.tar.gz` | NPS v0.35.8 服务端（Web 管理 + 客户端接入 + P2P + HTTP/HTTPS 代理），内置 Web 资源 |
+| DDNS-GO 动态域名 | `ddnsgo` | v1.0.1 | `packages/ddnsgo-v1.0.1.tar.gz` | DDNS-GO v6.18.3 动态域名解析（多服务商 Web 配置），支持 IPv4/IPv6、定时更新与日志 |
+| DDNSTO 内网穿透 | `ddnsto` | v1.0.1 | `packages/ddnsto-v1.0.1.tar.gz` | DDNSTO 4.2.9 官方 aarch64 客户端，填写令牌即可接入远程访问 |
+| Tailscale 组网 | `tailscale` | v1.0.1 | `packages/tailscale-v1.0.1.tar.gz` | Tailscale 1.80.3（OpenWrt aarch64）tailscaled，含登录链接获取、状态显示与子网路由配置 |
+| ZeroTier 虚拟局域网 | `zerotier` | v1.0.1 | `packages/zerotier-v1.0.1.tar.gz` | ZeroTier One 1.14.1 客户端（内置依赖库），支持多网络 ID、节点/网络状态显示与加入操作 |
 | 迅游加速器 | `xunyou` | v1.0.0 | `packages/xunyou-v1.0.0.tar.gz` | 迅游加速器路由插件 2.0.8.9 aarch64 核心（基于官方 ipk 提取），支持 LAN 接口/厂商/型号/版本配置，自动生成 plugin.conf 与防火墙脚本，支持启停/重启/日志 |
 | 集客 AC 无线控制器 | `gecoosac` | v1.0.0 | `packages/gecoosac-v1.0.0.tar.gz` | 集客 AC 无线控制器 V2.2_202510151606 原生 aarch64 核心（取自官方 arm64 容器镜像），支持 Web 端口/API 端口/密码/语言/HTTPS 配置，支持启停/重启/日志 |
 | 飞鱼分流 SK5 开源兼容版 | `sk5router` | v1.0.0 | `packages/sk5router-v1.0.0.tar.gz` | 飞鱼/SK5 分流开源兼容实现（非飞鱼官方闭源插件）：基于 sing-box 1.14.10，支持多 SK5 上游、urltest、规则走 SK5/规则直连/全局 SK5、域名后缀与 IP/CIDR 分流、mixed 与 redirect 透明入口、iptables LAN 透明代理 |
@@ -71,7 +71,7 @@
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
 | AdGuard Home | `adguardhome` | v1.1.3 | `packages/adguardhome-v1.1.3.tar.gz` | 局域网广告过滤 DNS，支持自动接管、上游配置与实时统计 |
-| SmartDNS 智能 DNS | `smartdns` | v1.0.0 | `packages/smartdns-v1.0.0.tar.gz` | SmartDNS Release48.5 aarch64 静态核心，多上游 DNS 测速、缓存加速、自定义配置 |
+| SmartDNS 智能 DNS | `smartdns` | v1.0.1 | `packages/smartdns-v1.0.1.tar.gz` | SmartDNS Release48.5 aarch64 静态核心，多上游 DNS 测速、缓存加速、自定义配置 |
 
 ### 代理工具（1）
 
@@ -83,14 +83,14 @@
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| RustDesk 服务端 | `rustdesk` | v1.0.0 | `packages/rustdesk-v1.0.0.tar.gz` | RustDesk Server OSS 1.1.16，内置 hbbs 信令与 hbbr 中继、公钥显示与可配置端口 |
+| RustDesk 服务端 | `rustdesk` | v1.0.1 | `packages/rustdesk-v1.0.1.tar.gz` | RustDesk Server OSS 1.1.16，内置 hbbs 信令与 hbbr 中继、公钥显示与可配置端口 |
 | VRemote 远程终端 开源兼容版 | `vremote` | v1.0.0 | `packages/vremote-v1.0.0.tar.gz` | VRemote 远程管理/远程终端开源兼容实现（基于 GoTTY 1.11.0，非商业 VRemote 官方客户端）：Web 终端、Basic Auth 账号密码、只读/可写、最大连接数、自定义启动命令 |
 
 ### 网盘与存储（14）
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| OpenList 网盘 | `openlist` | v1.0.0 | `packages/openlist-v1.0.0.tar.gz` | OpenList v4.2.5 lite（AList 社区版）aarch64，内置 Web 管理，支持多存储/WebDAV/离线任务 |
+| OpenList 网盘 | `openlist` | v1.0.1 | `packages/openlist-v1.0.1.tar.gz` | OpenList v4.2.5 lite（AList 社区版）aarch64，内置 Web 管理，支持多存储/WebDAV/离线任务 |
 | Cloudreve 网盘 | `cloudreve` | v1.0.0 | `packages/cloudreve-v1.0.0.tar.gz` | Cloudreve 网盘 4.20.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 | Croc 文件快传 | `croc` | v1.0.0 | `packages/croc-v1.0.0.tar.gz` | Croc 文件快传 11.7.5 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 | Dufs 静态文件服务 | `dufs` | v1.0.0 | `packages/dufs-v1.0.0.tar.gz` | Dufs 静态文件服务 0.48.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
@@ -109,8 +109,8 @@
 
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
-| 日志推送 LogPush | `logpush` | v1.0.0 | `packages/logpush-v1.0.0.tar.gz` | 多平台日志推送：支持 12 种平台、关键词过滤、定时采集、启动通知、测试与立即推送、日志查看 |
-| 自动任务 AutoTask | `autotask` | v1.0.0 | `packages/autotask-v1.0.0.tar.gz` | 纯脚本计划任务：5 字段 cron、@reboot、@every、@daily/@weekly/@monthly，支持立即运行与日志 |
+| 日志推送 LogPush | `logpush` | v1.0.1 | `packages/logpush-v1.0.1.tar.gz` | 多平台日志推送：支持 12 种平台、关键词过滤、定时采集、启动通知、测试与立即推送、日志查看 |
+| 自动任务 AutoTask | `autotask` | v1.0.1 | `packages/autotask-v1.0.1.tar.gz` | 纯脚本计划任务：5 字段 cron、@reboot、@every、@daily/@weekly/@monthly，支持立即运行与日志 |
 | Alertmanager 告警 | `alertmanager` | v1.0.0 | `packages/alertmanager-v1.0.0.tar.gz` | Alertmanager 告警 0.35.1 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 | Blackbox Exporter | `blackbox` | v1.0.0 | `packages/blackbox-v1.0.0.tar.gz` | Blackbox Exporter 0.30.0 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
 | Centrifugo 实时消息 | `centrifugo` | v1.0.0 | `packages/centrifugo-v1.0.0.tar.gz` | Centrifugo 实时消息 6.10.6 aarch64 核心，端口/参数/配置文件可调，支持启停/重启/保存回滚与日志 |
@@ -237,20 +237,20 @@ natfrp-v1.0.1.tar.gz                   3522ec365c0ab91f72fde90822ca19f9cacc3c760
 natpierce-v1.0.0.tar.gz                ad31a2483e75b4323c9ceee37937af619393e4d35037087400afd17c30f04320
 vnts-v1.0.0.tar.gz                     077bf8863b46d0324fbd0fef0f7153fa49c07e244b04df062d599f60f9d1f3df
 vnt-v1.0.0.tar.gz                      b547f09548c66f4ded50b815a598e830b08134d49ba4a4b07ee205b4ff2b3ec3
-smartdns-v1.0.0.tar.gz                 941073052f1a314307cb2dba7c46ac0b701ded1c94fa73a379f6e42b6b5fadb7
-frpc-v1.0.0.tar.gz                     86aacfc0d10eed7162a91aa680da5e1104e97f89c8814bc095d7c9ea27ee0067
-frps-v1.0.0.tar.gz                     e769466d3ff99414f8e0e7bf68d3f1f55c8ed85632d5b11a45b3ee2cf44ed1ec
-lucky-v1.0.0.tar.gz                    a7f8f01f96d7c41f20c8caceee44d947b9246df8a6c92b12d680b1507b2decee
-npc-v1.0.0.tar.gz                      ffbff64d8cad1340a2821e596170393a7b366de9069aa16b22f832da7aa5b5c2
-nps-v1.0.0.tar.gz                      27c9369b6b037fa1ec8847cf7423b6e0275a78f046c729c694157b537337f1c2
-ddnsgo-v1.0.0.tar.gz                   fb12e65c1bf6716ac732c2a2ab64cac592dfd3080eddb5604d13223eb3ef59d9
-ddnsto-v1.0.0.tar.gz                   6d345001f7c6a42d1e155838fe8e5aa6b813b2a1cc2e6a4c0fa98c887895ccea
-tailscale-v1.0.0.tar.gz                320ccc3f9fc6d6e7d432769457b09745e8031ca737bdfc1ea737f36bbbb3a6ad
-zerotier-v1.0.0.tar.gz                 953c31b4a377fc662d974b71fff4fea8931f5c5a921f30a54ac11c475d792a67
-rustdesk-v1.0.0.tar.gz                 76732071b5533cccffb02cef86bc1564a51b644e08b5fef77fe7a6b2aaf07eec
-openlist-v1.0.0.tar.gz                 1be91be321d87e88af3e13ea6c815c84ab35cf17d9d93b02810e8958edc5fe47
-logpush-v1.0.0.tar.gz                  ba1e112d1cad8e74838b852f741e93b7df9dc4c1362f231a274b9c1e795ed926
-autotask-v1.0.0.tar.gz                 7a834111facdad6e6f85250e3daaec111591935c601fc763036fefb84680784b
+smartdns-v1.0.1.tar.gz                 a92c49e435f59eedfc898ee50ae533dbfa4f6d3bc728644b82f9221c18306811
+frpc-v1.0.1.tar.gz                     96f6f4706347c7dcf90a5f1761c8ffacd1e899352e2c0e5c9f85a13bc36884c0
+frps-v1.0.1.tar.gz                     1f0402dc6eae441298e5ee91e40bab71eafac853ba6d876eae50ead95eef15a1
+lucky-v1.0.1.tar.gz                    9d646755a1c77852953a8d5316267cd39dcea4027582791a1eb0c19184ed4390
+npc-v1.0.1.tar.gz                      f18df74e2f38982d6220cc1c7db05ba480c38bc6eb711dfed0d022e80f1b6e58
+nps-v1.0.1.tar.gz                      c3dd0146589b7d1dfac90ad3e003a51b16ccd9db656dc5d07331c3c406df479b
+ddnsgo-v1.0.1.tar.gz                   124e9c21c74a4326c9e7977036e02be0552f98186642b24f32334b7417fd5a04
+ddnsto-v1.0.1.tar.gz                   68719904615801f4cd812b31d5602c81534361711a1c31c52a3d50aaca48bad6
+tailscale-v1.0.1.tar.gz                4296764de271258d27a5b78f58d765263431383ab50c667675d1b69620ce1559
+zerotier-v1.0.1.tar.gz                 5c2a886342ed983dd301bd25582640ec34b557a8fce973337e2686954e5c76a0
+rustdesk-v1.0.1.tar.gz                 50ebeb124157308c6b10406be92fefa4477b4d74235985ca61863e75dc17920b
+openlist-v1.0.1.tar.gz                 2e6f80b39807ff9e826b6402927ea5d31daca154f043979bddac5b02361b2f62
+logpush-v1.0.1.tar.gz                  3b081b99673aa7da651eb435e094e3967be302ca73b7643553a9ca6681610abe
+autotask-v1.0.1.tar.gz                 336877250f73257ecace647d239d81cfaffbc88d8e883f08c49069184f5f70c4
 xunyou-v1.0.0.tar.gz                    6be03b332ae19e0a3a6cd1ab7baec929445c92b7a89fc8f5b67bcb8b66a2baf1
 gecoosac-v1.0.0.tar.gz                  8895dac7e30ff0be207107a10f944cd21203648238607c8f028eae7008ca5dbf
 sk5router-v1.0.0.tar.gz                 c98770dbc1f64af103209d5f304f6bc945d6ee3efb2640baf5fdb8e0aa13faa1
@@ -361,7 +361,7 @@ zola-v1.0.0.tar.gz                      8a2aeba2daf10cd0a2bcdd81ad916e502df716f8
 
 > 下载说明：单包大于 20MB 的插件，`catalog.db` 中的下载地址使用 `raw.githubusercontent.com`（jsDelivr 对超过 20MB 的单文件返回 403）；其余仍使用 jsDelivr CDN。如当前网络访问 GitHub 受限，请为路由器配置代理后安装大包。
 
-> 2026-12-24 修复：14 个旧版插件（`frpc`/`frps`/`lucky`/`npc`/`nps`/`ddnsgo`/`ddnsto`/`tailscale`/`zerotier`/`rustdesk`/`openlist`/`smartdns`/`logpush`/`autotask`）的 `scripts/common.sh` 统一改为通过 `BASH_SOURCE[0]` 定位插件目录，解决启动时报“缺少核心文件”的问题；`catalog.db` 中全部插件包地址已固定到该修复提交，避免 CDN 缓存旧包。
+> 2026-12-24 修复：14 个旧版插件（`frpc`/`frps`/`lucky`/`npc`/`nps`/`ddnsgo`/`ddnsto`/`tailscale`/`zerotier`/`rustdesk`/`openlist`/`smartdns`/`logpush`/`autotask`）已升级到 **v1.0.1**：`scripts/common.sh` 统一改为通过 `BASH_SOURCE[0]` 定位插件目录，修复启动报“缺少核心文件”的问题；`catalog.db` 中全部插件包地址已固定到修复提交，避免 CDN 返回旧包。
 
 ## 插件图标说明（官方 Logo）
 
