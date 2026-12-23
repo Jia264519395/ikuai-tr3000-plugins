@@ -213,7 +213,7 @@
 - 需要外部数据库的插件：`listmonk`（PostgreSQL）、`miniflux`（PostgreSQL）、`woodpecker`（默认 sqlite，可改配置）；默认配置仅作模板，需按实际修改。
 - 需要手动初始化或凭据的插件：`cloudflared`（填 Tunnel Token）、`netbird`（填 Setup Key）、`stepca`（需先准备 CA 配置/密钥）、`nebula`（启动时用内置 `nebula-cert` 自动生成 CA 与主机证书，首次可用；TUN 需要 `/dev/net/tun`）、`wireproxy`/`wireguard` 配置（默认占位密钥，需替换）、`pgrok`、`easytier`、`hevtunnel`、`tun2socks` 等按实际网络填写。
 - `gitea` / `gogs` 需要系统有 `git` 才能提供完整 Git 仓库功能；本固件默认未内置 git，可启动 Web 界面但 Git 操作会受限。
-- `owncast` 默认使用 8080 以外指定端口 `@PORT@`；`newly` 首次启动会自动建库。`qbittorrent` 首次启动后请查看日志中的临时密码并修改。
+- `owncast` 默认使用 8080 以外指定端口 `@PORT@`；首次启动会自动建库。`qbittorrent` 首次启动后请查看日志中的临时密码并修改。
 - **体积提示**：100 个常用软件插件包含大量静态核心（总计约 1.35 GiB 压缩包），建议按需安装，不必一次全部安装到路由器；插件卸载后请清理 `/tmp/<id>`。
 
 ## 安装方法
@@ -265,7 +265,7 @@ centrifugo-v1.0.0.tar.gz               a491c613e159e743ed62b1f5a4b4e646919300f59
 chinadns-v1.0.0.tar.gz                 65c2272240c45baa0908faf6e71b74cf0841830f1e6774f7734985e8086f6fe2
 chisel-v1.0.0.tar.gz                   ec79d6f071bcd10072208bc29e0909a387b9179e11c3e3c33231fe93c2237db4
 cloudflared-v1.0.0.tar.gz              c8d3b721e1547080562c7a70191d41a6042652972b3e47eeeb2c92d0cc554ced
-cloudreve-v1.0.0.tar.gz                48f09bc9c7169687e82e6c226de2693fa6d36d86464e3143364a83fc17910ee3
+cloudreve-v1.0.0.tar.gz                bdfba39459b7913c0e22b87ab9175009461f8627bb2c94f9b49f2d9b6c7edbc9
 coredns-v1.0.0.tar.gz                  e1c470a0cbbe05844f729db87091e3a8c32a2c10b83599b8857bcb1cfb7c3a75
 croc-v1.0.0.tar.gz                     5c068e51ab2bf5ecf7eca022ac8ec100d4bcb94a87badc0a5112dbfc677da141
 dufs-v1.0.0.tar.gz                     6c107292aac9c7027c77f3e8ce489914f3de9f3c5d6d0d1688d62dbddf1d1fa9
