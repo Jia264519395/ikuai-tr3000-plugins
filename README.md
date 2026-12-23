@@ -237,20 +237,20 @@ natfrp-v1.0.1.tar.gz                   3522ec365c0ab91f72fde90822ca19f9cacc3c760
 natpierce-v1.0.0.tar.gz                ad31a2483e75b4323c9ceee37937af619393e4d35037087400afd17c30f04320
 vnts-v1.0.0.tar.gz                     077bf8863b46d0324fbd0fef0f7153fa49c07e244b04df062d599f60f9d1f3df
 vnt-v1.0.0.tar.gz                      b547f09548c66f4ded50b815a598e830b08134d49ba4a4b07ee205b4ff2b3ec3
-smartdns-v1.0.0.tar.gz                 1f6a6ac2c5a2e604c3b8d027ebcec0259a38598ae55c05a4dc016c37b1514a30
-frpc-v1.0.0.tar.gz                     804562c1677c600e45a1d4005114d96240015d75636b803dd6f1cfb9d819e609
-frps-v1.0.0.tar.gz                     5f1766bd224311ebfab33ca2f607a6670456796a0c18ac9c0f16b8ba285453ec
-lucky-v1.0.0.tar.gz                    fd78e54d5febef3b0573ac23a332ce8fa70552ecdc56c91c9ead8d1c12df99b5
-npc-v1.0.0.tar.gz                      f0ce40900028e5cfe07b9cf0b02b2a88795128fde506c8f6947a1820f23408ee
-nps-v1.0.0.tar.gz                      d1e36c6d0838cbb724971ff0e5ca41509c8c7ccb863b9e86f048f8e6aa683f93
-ddnsgo-v1.0.0.tar.gz                   eb2b0bfdbb9bf46d0607e381f29e95ac590c6f5a748acd27733ba9894f96f751
-ddnsto-v1.0.0.tar.gz                   d12e2ede87d4897df5443f03c3d0ed012665678ebb76243a1767231e59dd61d1
-tailscale-v1.0.0.tar.gz                3dda1e06281c5f70cf36a41fc8ec5f3c4c11a55fa4d4bce64b6e6be717c4c535
-zerotier-v1.0.0.tar.gz                 76829c963b29485585b9c8144b89da32c889e7f963bd028a1f95b85357b7a61e
-rustdesk-v1.0.0.tar.gz                 833304bafbd549511d1e5c2216ba123a06e0235992619b8bfd63e49e27493335
-openlist-v1.0.0.tar.gz                 7c8c0ff45297ae28f0fb0420ddd21ae88a3f41365374e27ae5d37d59637432e9
-logpush-v1.0.0.tar.gz                  2f90bfc7f2af27ab80835a9b144328335a66d9661ffcaf228a36c9ca746b7bb8
-autotask-v1.0.0.tar.gz                 8ac114f1cf2bb9e21804edfccd1da0e0fd458360d8a9cae7921b1df56c96b555
+smartdns-v1.0.0.tar.gz                 941073052f1a314307cb2dba7c46ac0b701ded1c94fa73a379f6e42b6b5fadb7
+frpc-v1.0.0.tar.gz                     86aacfc0d10eed7162a91aa680da5e1104e97f89c8814bc095d7c9ea27ee0067
+frps-v1.0.0.tar.gz                     e769466d3ff99414f8e0e7bf68d3f1f55c8ed85632d5b11a45b3ee2cf44ed1ec
+lucky-v1.0.0.tar.gz                    a7f8f01f96d7c41f20c8caceee44d947b9246df8a6c92b12d680b1507b2decee
+npc-v1.0.0.tar.gz                      ffbff64d8cad1340a2821e596170393a7b366de9069aa16b22f832da7aa5b5c2
+nps-v1.0.0.tar.gz                      27c9369b6b037fa1ec8847cf7423b6e0275a78f046c729c694157b537337f1c2
+ddnsgo-v1.0.0.tar.gz                   fb12e65c1bf6716ac732c2a2ab64cac592dfd3080eddb5604d13223eb3ef59d9
+ddnsto-v1.0.0.tar.gz                   6d345001f7c6a42d1e155838fe8e5aa6b813b2a1cc2e6a4c0fa98c887895ccea
+tailscale-v1.0.0.tar.gz                320ccc3f9fc6d6e7d432769457b09745e8031ca737bdfc1ea737f36bbbb3a6ad
+zerotier-v1.0.0.tar.gz                 953c31b4a377fc662d974b71fff4fea8931f5c5a921f30a54ac11c475d792a67
+rustdesk-v1.0.0.tar.gz                 76732071b5533cccffb02cef86bc1564a51b644e08b5fef77fe7a6b2aaf07eec
+openlist-v1.0.0.tar.gz                 1be91be321d87e88af3e13ea6c815c84ab35cf17d9d93b02810e8958edc5fe47
+logpush-v1.0.0.tar.gz                  ba1e112d1cad8e74838b852f741e93b7df9dc4c1362f231a274b9c1e795ed926
+autotask-v1.0.0.tar.gz                 7a834111facdad6e6f85250e3daaec111591935c601fc763036fefb84680784b
 xunyou-v1.0.0.tar.gz                    6be03b332ae19e0a3a6cd1ab7baec929445c92b7a89fc8f5b67bcb8b66a2baf1
 gecoosac-v1.0.0.tar.gz                  8895dac7e30ff0be207107a10f944cd21203648238607c8f028eae7008ca5dbf
 sk5router-v1.0.0.tar.gz                 c98770dbc1f64af103209d5f304f6bc945d6ee3efb2640baf5fdb8e0aa13faa1
@@ -360,6 +360,8 @@ zola-v1.0.0.tar.gz                      8a2aeba2daf10cd0a2bcdd81ad916e502df716f8
 
 
 > 下载说明：单包大于 20MB 的插件，`catalog.db` 中的下载地址使用 `raw.githubusercontent.com`（jsDelivr 对超过 20MB 的单文件返回 403）；其余仍使用 jsDelivr CDN。如当前网络访问 GitHub 受限，请为路由器配置代理后安装大包。
+
+> 2026-12-24 修复：14 个旧版插件（`frpc`/`frps`/`lucky`/`npc`/`nps`/`ddnsgo`/`ddnsto`/`tailscale`/`zerotier`/`rustdesk`/`openlist`/`smartdns`/`logpush`/`autotask`）的 `scripts/common.sh` 统一改为通过 `BASH_SOURCE[0]` 定位插件目录，解决启动时报“缺少核心文件”的问题；`catalog.db` 中全部插件包地址已固定到该修复提交，避免 CDN 缓存旧包。
 
 ## 插件图标说明（官方 Logo）
 
