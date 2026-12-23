@@ -71,7 +71,7 @@
 | 插件 | 插件 ID | 版本 | 文件 | 说明 |
 |---|---|---|---|---|
 | AdGuard Home | `adguardhome` | v1.1.3 | `packages/adguardhome-v1.1.3.tar.gz` | 局域网广告过滤 DNS，支持自动接管、上游配置与实时统计 |
-| SmartDNS 智能 DNS | `smartdns` | v1.0.2 | `packages/smartdns-v1.0.2.tar.gz` | SmartDNS Release48.5 aarch64 静态核心，多上游 DNS 测速、缓存加速、自定义配置 |
+| SmartDNS 智能 DNS | `smartdns` | v1.0.3 | `packages/smartdns-v1.0.3.tar.gz` | SmartDNS Release48.5 aarch64 静态核心，多上游 DNS 测速、缓存加速、自定义配置 |
 
 ### 代理工具（1）
 
@@ -237,7 +237,7 @@ natfrp-v1.0.1.tar.gz                   3522ec365c0ab91f72fde90822ca19f9cacc3c760
 natpierce-v1.0.0.tar.gz                ad31a2483e75b4323c9ceee37937af619393e4d35037087400afd17c30f04320
 vnts-v1.0.0.tar.gz                     077bf8863b46d0324fbd0fef0f7153fa49c07e244b04df062d599f60f9d1f3df
 vnt-v1.0.0.tar.gz                      b547f09548c66f4ded50b815a598e830b08134d49ba4a4b07ee205b4ff2b3ec3
-smartdns-v1.0.2.tar.gz                 11b54f60f0203dc6cc4cdf02d522fd8f4cd70450700cf4790042fadd0780aeb8
+smartdns-v1.0.3.tar.gz                 ee81d01a4a0283e0de8f12076e6e25925af2271d182b54adacd0009fdadd1614
 frpc-v1.0.2.tar.gz                     3ae19e134f04cabced33c5a2d80af168a0401cd0ade43d60ba4a89af4316d572
 frps-v1.0.2.tar.gz                     6fcfb86b1a73bd85fefecdcda663dbdbf21b3e87aa53a4b2abd605ffe7daa267
 lucky-v1.0.2.tar.gz                    4a1a75827f740440c842fcf07da064beedc5b3af70949063b35e4967e62ad456
